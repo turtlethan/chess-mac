@@ -1,9 +1,8 @@
 {
   "notes" : [
-    "Owner of Chess.mac badge on turtlethan's profile",
-    "The Chess.mac badge turns on by itself, with no text in your status. You can turn it off in Options"
+    "Pick your own app icon: 9 colors, with a knight, turtle, queen, king or brilliant"
   ],
-  "sha256" : "c5926dd2098a1e9e2ad470c2d772c35edf4ab8a012b4c7f4813399586c41c70d",
-  "size" : 878569,
-  "version" : "1.25"
+  "sha256" : "38fb8de2e6c49a6b96b895da57f85d08a555c919833943d53e8e5c8e52fa4602",
+  "size" : 904776,
+  "version" : "1.26"
 }

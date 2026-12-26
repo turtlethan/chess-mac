@@ -16,7 +16,7 @@
 <meta name="theme-color" content="#242622">
 <link rel="icon" href="icon.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Chess.mac","operatingSystem":"macOS 13 or later","applicationCategory":"GameApplication","softwareVersion":"1.25","author":{"@type":"Person","name":"turtlethan"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Chess.mac","operatingSystem":"macOS 13 or later","applicationCategory":"GameApplication","softwareVersion":"1.26","author":{"@type":"Person","name":"turtlethan"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
 </script>
 <style>
 :root{--bg:#242622;--deep:#1a1c19;--panel:#2f322d;--line:#41453e;--text:#eef0e9;--dim:#b0b5a8;--green:#7fb557;--green-lo:#527c36;--sq-l:#dde2cd;--sq-d:#66915a;
@@ -98,7 +98,7 @@ section{padding:88px 0}
 .steps b{color:var(--text)}
 footer{border-top:1px solid var(--line);padding:32px 0 48px;font-size:.92rem}
 footer p{max-width:62em}
-.wide{grid-column:1/-1}
+.icons{display:flex;gap:4px}.icons img{display:block;flex:0 1 58px;min-width:0;height:auto}
 @media(max-width:1100px){.win .by{display:none}}
 @media(max-width:860px){.hero,.row,.get{grid-template-columns:minmax(0,1fr);gap:40px}.hero{padding:24px 0 64px}.trio{grid-template-columns:minmax(0,1fr)}section{padding:64px 0}}
 @media(max-width:520px){.player .by,.win .tm,.demo .bars,.demo .of{display:none}.demo{padding:12px}.demo .player{font-size:11px;gap:7px}.demo .cover{width:26px;height:26px}.win{grid-template-columns:minmax(0,1fr);padding:12px}.moves{display:none}.side{flex-direction:row;justify-content:space-between}}
@@ -147,7 +147,8 @@ footer p{max-width:62em}
     <div class="card"><h3>Favorites and nicknames</h3><p>Star players to find them fast, and give them nicknames that only you can see.</p><div class="demo" aria-hidden="true"><b>Hikaru <span style="color:var(--dim)">(The Speedy One)</span></b><div style="margin-top:8px"><b class="uses" style="background:#3d413a;color:#fff"><span style="color:#f7c631">&#9733;&#xFE0E;</span> Favorite</b></div></div></div>
     <div class="card"><h3>Smooth from page to page</h3><p>Pages blend into each other, and a two-finger swipe takes you back or forward. Swiping is off during a game, so you can't leave by accident.</p></div>
     <div class="card"><h3>Updates itself</h3><p>Chess.mac checks this website for a new version and asks before installing it. You can read what changed in its settings.</p></div>
-    <div class="card wide"><h3>Fewer freezes mid-game</h3><p>Ads refreshing during a game can make the board hitch, so ad services are blocked while you play. Prefer to leave ads on? Turn this off in the Options menu.</p></div>
+    <div class="card"><h3>Pick your own icon</h3><p>Choose from 9 colors and 5 pictures for the app's icon in your Dock. Yes, one of them is a turtle.</p><div class="demo icons" aria-hidden="true"><img src="icons/purple-turtle.png" alt="" width="58" height="58" loading="lazy"><img src="icons/green-knight.png" alt="" width="58" height="58" loading="lazy"><img src="icons/gold-queen.png" alt="" width="58" height="58" loading="lazy"><img src="icons/black-brilliant.png" alt="" width="58" height="58" loading="lazy"><img src="icons/pink-king.png" alt="" width="58" height="58" loading="lazy"></div></div>
+    <div class="card"><h3>Fewer freezes mid-game</h3><p>Ads refreshing during a game can make the board hitch, so ad services are blocked while you play. Prefer to leave ads on? Turn this off in the Options menu.</p></div>
   </div>
 </div></section>
 
