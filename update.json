@@ -1,8 +1,9 @@
 {
   "notes" : [
-    "Pick your own app icon: 9 colors, with a knight, turtle, queen, king or brilliant"
+    "A Discord server for Chess.mac, with a Join Our Discord button in the Chess.mac menu and settings",
+    "A new tour: every card has its own color and a big animation, and there is one for our Discord"
   ],
-  "sha256" : "38fb8de2e6c49a6b96b895da57f85d08a555c919833943d53e8e5c8e52fa4602",
-  "size" : 904776,
-  "version" : "1.26"
+  "sha256" : "41ec24125f139d4711429a3f7354b0258c5ddf4b3e56de9fbdf42ea46eb9c3b9",
+  "size" : 932996,
+  "version" : "1.27"
 }
