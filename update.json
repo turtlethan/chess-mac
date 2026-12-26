@@ -1,9 +1,14 @@
 {
   "notes" : [
-    "Turtle Streak: swap your streak's fire for a cool turtle, in 8 colors. It's off until you turn it on in the Chess.mac settings",
-    "The player in the title bar now shows whatever is playing on your Mac: Spotify, Apple Music, videos in your browser and more"
+    "The streak turtle levels up: it gets a new color at 7, 14, 30, 60, 100, 200 and 365 days, instead of a color you pick, with a big level-up animation",
+    "Session stats when you quit: wins, losses, rating change and time played",
+    "Tilt check: after 3 losses in a row, a turtle swims in and suggests a break",
+    "Streak reminder: a notification in the evening if your streak isn't safe yet, even when the app is closed",
+    "Checks for a new version as soon as you open the app",
+    "A better looking tour, where every card makes its own entrance, and cards that show the big new features after an update",
+    "Fixed: If you were in a game or offline when the app looked for an update, it could take 6 hours to look again"
   ],
-  "sha256" : "3c5ad5f0727f35d8f2d0c5348dbf6b8eff2bc58e069393ac41f71b86f0a8ccd8",
-  "size" : 988709,
-  "version" : "1.28"
+  "sha256" : "d9b6d83992f47c6c3a1cffa0e25ac921251d1a7df8856d18a67fdefab3ee3ad9",
+  "size" : 1125998,
+  "version" : "1.29"
 }
