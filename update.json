@@ -1,11 +1,13 @@
 {
   "notes" : [
-    "Share card: after a win, get a picture of the final board to copy, save or send to friends",
-    "Rating goal: pick a rating to reach, see your progress after each game, and get a party when you make it",
-    "New win celebrations: Fireworks, Falling Pieces, Shooting Stars, Balloons and Surprise Me, in Chess.com's Win Celebration menu",
-    "Your opponent's win rate next to their rating, for the mode you're playing"
+    "Daily quests: three small goals every day, with 8 hats for your turtles to unlock",
+    "A turtle in your menu bar with your rating, streak, quests, friends online and Daily games",
+    "Friend alerts: a notification when one of your favorites comes online",
+    "An animation when an online game starts, with both players and their ratings",
+    "The streak pop-up shows your turtle instead of the fire, and the turtle flips when you click it",
+    "Fixed: Solving a checkmate puzzle no longer counts as winning a game"
   ],
-  "sha256" : "1d4cb9398da3e2948aa359c83067c8167a276cb96fade2d60fbbd437d5d453cb",
-  "size" : 1322856,
-  "version" : "1.30"
+  "sha256" : "5dc078f8f4223066cae35f9e359aa69c75fcd77021920e39849df2bbc9f5f9a2",
+  "size" : 1486579,
+  "version" : "1.31"
 }
