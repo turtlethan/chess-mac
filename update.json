@@ -1,0 +1,10 @@
+{
+  "notes" : [
+    "The tour waits until you've signed in",
+    "A Follow turtlethan button at the end of the tour",
+    "Fixed: The Chess.mac settings open faster"
+  ],
+  "sha256" : "8dd0f7218a880cf444f39ee31be04eb407651a41e29e82cb00d85db36bb18428",
+  "size" : 854120,
+  "version" : "1.24"
+}
