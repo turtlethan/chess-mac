@@ -15,7 +15,7 @@
 <meta name="theme-color" content="#242622">
 <link rel="icon" href="icon.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Chess.mac","operatingSystem":"macOS 13 or later","applicationCategory":"GameApplication","softwareVersion":"1.2","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Chess.mac","operatingSystem":"macOS 13 or later","applicationCategory":"GameApplication","softwareVersion":"1.5","author":{"@type":"Person","name":"turtlethan"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
 </script>
 <style>
 :root{--bg:#242622;--deep:#1a1c19;--panel:#2f322d;--line:#41453e;--text:#eef0e9;--dim:#b0b5a8;--green:#7fb557;--green-lo:#527c36;--sq-l:#dde2cd;--sq-d:#66915a;
@@ -44,6 +44,7 @@ nav a:last-child:hover{color:var(--text)}
 .hero small{display:block;margin-top:22px;color:var(--dim);font-size:.92rem}
 /* app window */
 .win{background:var(--deep);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 30px 70px #0008;padding:18px;display:grid;grid-template-columns:minmax(0,1fr) 148px;gap:16px}
+.dots{grid-column:1/-1;display:flex;gap:8px;margin:-4px 0 -2px}.dots i{width:12px;height:12px;border-radius:50%}
 .board{position:relative;aspect-ratio:1;border-radius:6px;overflow:hidden;background:conic-gradient(var(--sq-d) 25%,var(--sq-l) 0 50%,var(--sq-d) 0 75%,var(--sq-l) 0) 0 0/25% 25%;container-type:inline-size}
 .pc{position:absolute;width:12.5%;height:12.5%;display:grid;place-items:center;font:10.4cqw/1 "Apple Symbols","Segoe UI Symbol","Noto Sans Symbols 2",sans-serif;transition:transform .32s cubic-bezier(.3,.7,.3,1),opacity .2s;will-change:transform;user-select:none}
 .w{color:#fbfbf5;-webkit-text-stroke:.35cqw #3a4034;paint-order:stroke fill}
@@ -98,6 +99,7 @@ footer p{max-width:62em}
       <small>Unofficial and not made by Chess.com. Needs macOS 13 or later.</small>
     </div>
     <div class="win" role="img" aria-label="A chess board replaying Morphy's Opera Game from 1858">
+      <div class="dots" aria-hidden="true"><i style="background:#ee6a5f"></i><i style="background:#f5bd4f"></i><i style="background:#61c454"></i></div>
       <div class="board" id="board"></div>
       <div class="side"><div><b>The Opera Game</b><br><span>Paris, 1858</span></div><div class="moves"><ol id="moves"></ol></div><span id="status">White to move</span></div>
     </div>
@@ -124,7 +126,7 @@ footer p{max-width:62em}
 </div></section>
 
 <section class="alt" id="download"><div class="wrap get">
-  <div><h2>Get Chess.mac</h2><p style="margin-top:16px">Free, for Apple silicon and Intel Macs on macOS 13 or later. You sign in with your own Chess.com account.</p>
+  <div><h2>Get Chess.mac</h2><p style="margin-top:16px">Free, for Apple silicon and Intel Macs on macOS 13 or later. You sign in with your own Chess.com account. Ad services are blocked while a game is running, and you can switch that off in the Options menu.</p>
   <a class="btn" href="downloads/Chess.mac.dmg" download>Download for Mac</a></div>
   <ol class="steps">
     <li><span><b>Open the download</b> and drag Chess.mac into Applications.</span></li>
@@ -133,7 +135,7 @@ footer p{max-width:62em}
   </ol>
 </div></section>
 
-<footer><div class="wrap"><p>Chess.mac is an independent fan project. It isn't affiliated with, endorsed by or sponsored by Chess.com. It opens the Chess.com website, and that name belongs to its owner.</p></div></footer>
+<footer><div class="wrap"><p style="margin-bottom:10px;color:var(--text)">Made by <a href="https://github.com/turtlethan">turtlethan</a></p><p>Chess.mac is an independent fan project. It isn't affiliated with, endorsed by or sponsored by Chess.com. It opens the Chess.com website, and that name belongs to its owner.</p></div></footer>
 
 <script>
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
