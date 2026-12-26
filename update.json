@@ -1,13 +1,15 @@
 {
   "notes" : [
-    "Daily quests: three small goals every day, with 8 hats for your turtles to unlock",
-    "A turtle in your menu bar with your rating, streak, quests, friends online and Daily games",
-    "Friend alerts: a notification when one of your favorites comes online",
-    "An animation when an online game starts, with both players and their ratings",
-    "The streak pop-up shows your turtle instead of the fire, and the turtle flips when you click it",
-    "Fixed: Solving a checkmate puzzle no longer counts as winning a game"
+    "Turtle Race: every win moves your turtle in a weekly race against your friends. They only need a Chess.com username",
+    "Secret achievements: 13 hidden badges to find",
+    "Seasonal events, with hats you keep if you win a game during one, and falling snow, hearts or pumpkins",
+    "A desktop widget with your rating, streak and today's quests",
+    "The buttons on the home and play pages, like 3 min and Start Game, bounce when you press them",
+    "The first-launch tour shows quests, hats, friend alerts and the share card",
+    "Your opponent's win rate is shorter: just the percentage",
+    "Fixed: Nothing covers the board when an online game starts anymore: the VS animation is gone"
   ],
-  "sha256" : "5dc078f8f4223066cae35f9e359aa69c75fcd77021920e39849df2bbc9f5f9a2",
-  "size" : 1486579,
-  "version" : "1.31"
+  "sha256" : "f079637da65dc8273a96a578c35871b5aedf4f8a74aa8175c80831b9c82d1d22",
+  "size" : 1738327,
+  "version" : "1.33"
 }
