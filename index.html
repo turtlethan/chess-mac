@@ -98,7 +98,7 @@ footer p{max-width:62em}
 .wide{grid-column:1/-1}
 @media(max-width:1100px){.win .by{display:none}}
 @media(max-width:860px){.hero,.row,.get{grid-template-columns:minmax(0,1fr);gap:40px}.hero{padding:24px 0 64px}.trio{grid-template-columns:minmax(0,1fr)}section{padding:64px 0}}
-@media(max-width:520px){.player .by,.win .tm,.demo .bars{display:none}.demo{padding:12px}.demo .player{font-size:11px;gap:7px}.demo .cover{width:26px;height:26px}.win{grid-template-columns:minmax(0,1fr);padding:12px}.moves{display:none}.side{flex-direction:row;justify-content:space-between}}
+@media(max-width:520px){.player .by,.win .tm,.demo .bars,.demo .of{display:none}.demo{padding:12px}.demo .player{font-size:11px;gap:7px}.demo .cover{width:26px;height:26px}.win{grid-template-columns:minmax(0,1fr);padding:12px}.moves{display:none}.side{flex-direction:row;justify-content:space-between}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pc{transition:none}.bars u{animation:none}}
 </style>
 </head>
@@ -113,7 +113,7 @@ footer p{max-width:62em}
       <small>Unofficial and not made by Chess.com. Needs macOS 13 or later.</small>
     </div>
     <div class="win" role="img" aria-label="A chess board replaying Morphy's Opera Game from 1858">
-      <div class="dots" aria-hidden="true"><i style="background:#ee6a5f"></i><i style="background:#f5bd4f"></i><i style="background:#61c454"></i><div class="player"><span class="cover"></span><span class="bars"><u></u><u></u><u></u><u></u></span><b>Night Rook</b><span class="by">&middot; Example Band</span><span class="tm">00:14 / 04:20</span><svg viewBox="0 0 44 11"><path d="M6 0v11L0 5.500zM12 0v11L6 5.500zM19 0h2.500v11H19zM23.500 0H26v11h-2.500zM32 0v11l6-5.500zM38 0v11l6-5.500z"/></svg></div></div>
+      <div class="dots" aria-hidden="true"><i style="background:#ee6a5f"></i><i style="background:#f5bd4f"></i><i style="background:#61c454"></i><div class="player"><span class="cover"></span><span class="bars"><u></u><u></u><u></u><u></u></span><b>Bohemian Rhapsody</b><span class="by">&middot; Queen</span><span class="tm">00:14<span class="of"> / 05:55</span></span><svg viewBox="0 0 44 11"><path d="M6 0v11L0 5.500zM12 0v11L6 5.500zM19 0h2.500v11H19zM23.500 0H26v11h-2.500zM32 0v11l6-5.500zM38 0v11l6-5.500z"/></svg></div></div>
       <div class="board" id="board"></div>
       <div class="side"><div><b>The Opera Game</b><br><span>Paris, 1858</span></div><div class="moves"><ol id="moves"></ol></div><span id="status">White to move</span></div>
     </div>
@@ -136,7 +136,7 @@ footer p{max-width:62em}
       <div class="note"><img src="icon.png" alt=""><div><b>Your move</b>It's your turn in a Daily game.</div></div></div>
     <div class="card"><h3>Steadier clicks</h3><p>A small wobble while clicking won't turn into a drag. Pick how much movement counts, or switch it off.</p></div>
     <div class="card"><h3>A tap when it matters</h3><p>Feel the trackpad when you're in check, or when your clock drops to 20 and 10 seconds.</p></div>
-    <div class="card"><h3>Your music, right there</h3><p>See what's playing in Spotify, with the cover and time, and pause or skip without leaving the board. Needs the Spotify app.</p><div class="demo" aria-hidden="true"><div class="player"><span class="cover"></span><span class="bars"><u></u><u></u><u></u><u></u></span><b>Night Rook</b><span class="by">&middot; Example Band</span><span class="tm">00:14 / 04:20</span><svg viewBox="0 0 44 11"><path d="M6 0v11L0 5.500zM12 0v11L6 5.500zM19 0h2.500v11H19zM23.500 0H26v11h-2.500zM32 0v11l6-5.500zM38 0v11l6-5.500z"/></svg></div></div></div>
+    <div class="card"><h3>Your music, right there</h3><p>See what's playing in Spotify, with the cover and time, and pause or skip without leaving the board. Needs the Spotify app.</p><div class="demo" aria-hidden="true"><div class="player"><span class="cover"></span><span class="bars"><u></u><u></u><u></u><u></u></span><b>Bohemian Rhapsody</b><span class="by">&middot; Queen</span><span class="tm">00:14<span class="of"> / 05:55</span></span><svg viewBox="0 0 44 11"><path d="M6 0v11L0 5.500zM12 0v11L6 5.500zM19 0h2.500v11H19zM23.500 0H26v11h-2.500zM32 0v11l6-5.500zM38 0v11l6-5.500z"/></svg></div></div></div>
     <div class="card"><h3>Your rating on Discord</h3><p>Your status can show your username, Elo and the game you're in.</p><div class="demo status" aria-hidden="true"><img src="icon.png" alt=""><div><b>Chess.mac</b><span>In a game &middot; Rapid &middot; 10 min<br>player &middot; Elo 1200 &middot; White</span></div></div></div>
     <div class="card wide"><h3>Fewer freezes mid-game</h3><p>Ads refreshing during a game can make the board hitch, so ad services are blocked while you play. Prefer to leave ads on? Turn this off in the Options menu.</p></div>
   </div>
