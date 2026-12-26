@@ -1,9 +1,9 @@
 {
   "notes" : [
-    "A Discord server for Chess.mac, with a Join Our Discord button in the Chess.mac menu and settings",
-    "A new tour: every card has its own color and a big animation, and there is one for our Discord"
+    "Turtle Streak: swap your streak's fire for a cool turtle, in 8 colors. It's off until you turn it on in the Chess.mac settings",
+    "The player in the title bar now shows whatever is playing on your Mac: Spotify, Apple Music, videos in your browser and more"
   ],
-  "sha256" : "41ec24125f139d4711429a3f7354b0258c5ddf4b3e56de9fbdf42ea46eb9c3b9",
-  "size" : 932996,
-  "version" : "1.27"
+  "sha256" : "3c5ad5f0727f35d8f2d0c5348dbf6b8eff2bc58e069393ac41f71b86f0a8ccd8",
+  "size" : 988709,
+  "version" : "1.28"
 }
