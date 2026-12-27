@@ -434,12 +434,12 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const burst = (() => {
   if (still) return () => {};
   const cv = document.createElement('canvas'), g = cv.getContext('2d'), bits = []; cv.id = 'fx'; cv.setAttribute('aria-hidden', 'true'); document.body.append(cv);
-  let on = false, last = 0;
+  let on = false, last = 0, top = 0;
   const frame = now => {
-    const dt = Math.max(0, Math.min(now - last, 40)) / 1000; last = now; g.clearRect(0, 0, cv.width, cv.height);
+    const dt = Math.max(0, Math.min(now - last, 40)) / 1000, moved = scrollY - top; last = now; top = scrollY; g.clearRect(0, 0, cv.width, cv.height);
     for (let i = bits.length - 1; i >= 0; i--) {
       const b = bits[i]; b.age += dt; if (b.age > b.life) { bits.splice(i, 1); continue; }
-      const drag = Math.pow(.16, dt); b.x += b.vx * dt; b.y += b.vy * dt; b.vx *= drag; b.vy = b.vy * drag + (b.kind === 1 ? -260 : 620) * dt; b.a += b.va * dt;
+      const drag = Math.pow(.16, dt); b.x += b.vx * dt; b.y += b.vy * dt - moved; b.vx *= drag; b.vy = b.vy * drag + (b.kind === 1 ? -260 : 620) * dt; b.a += b.va * dt;
       const k = b.age / b.life; g.globalAlpha = Math.min(1, (1 - k) * 2.2); g.save(); g.translate(b.x, b.y); g.rotate(b.a); g.fillStyle = g.strokeStyle = b.c;
       if (b.kind === 0) { g.scale(1, Math.cos(b.a * 2.3)); g.fillRect(-b.z / 2, -b.z / 2, b.z, b.z); }
       else if (b.kind === 1) { g.lineWidth = 2; g.beginPath(); g.arc(0, 0, b.z * .6 * Math.min(1, k * 8), 0, 7); g.stroke(); }
@@ -451,7 +451,7 @@ const burst = (() => {
   return (x, y, colors, n = 24, force = 1, kinds = [0, 0, 1, 2]) => {
     if (!on) { cv.width = innerWidth; cv.height = innerHeight; }
     for (let i = 0; i < n && bits.length < 220; i++) { const a = Math.random() * 6.283, v = (240 + Math.random() * 760) * force; bits.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 200 * force, a: a, va: (Math.random() - .5) * 11, z: (6 + Math.random() * 13) * Math.sqrt(force), c: colors[i % colors.length], kind: kinds[i % kinds.length], p: i % 6, age: 0, life: .8 + Math.random() * .9 }); }
-    if (!on) { on = true; last = performance.now(); requestAnimationFrame(frame); }
+    if (!on) { on = true; last = performance.now(); top = scrollY; requestAnimationFrame(frame); }
   };
 })();
 
@@ -655,12 +655,16 @@ if (document.documentElement.classList.contains('anim')) {
     const n = [...e.parentNode.children].indexOf(e), k = e.matches('.card') ? (e.closest('.three') ? 'bac'[n] : kinds[n % 5]) : e.matches('.steps li, .lane') ? 'c' : e.matches('.pond') ? 'e' : 'a';
     e.classList.add('rv', k); e.style.setProperty('--d', (e.closest('.three, .steps') ? n * .12 : 0) + 's');
   });
-  const once = new IntersectionObserver(es => es.forEach(({ target: e, isIntersecting }) => {
+  const once = new IntersectionObserver(es => es.forEach(({ target: t, isIntersecting }) => {
     if (!isIntersecting) return;
-    once.unobserve(e); e.classList.add('in'); if (e.closest('.card')) count(e);
-    setTimeout(() => e.classList.remove('rv', 'in', ...kinds), 1500);   // hands hovering back to the card
+    once.unobserve(t); if (t.matches('.hold')) t.querySelectorAll('.rv').forEach(show); else show(t);
   }), { threshold: .12 });
-  document.querySelectorAll('.rv').forEach(e => once.observe(e));
+  const show = e => {
+    e.classList.add('in'); if (e.closest('.card')) count(e);
+    setTimeout(() => e.classList.remove('rv', 'in', ...kinds), 1500);   // hands hovering back to the card
+  };
+  // The pinned streak screen clips what starts below it, so it reveals everything inside at once
+  document.querySelectorAll('.rv, .hold').forEach(e => { if (e.matches('.hold') || !e.closest('.hold')) once.observe(e); });
   // Headings rise word by word
   const words = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { words.unobserve(e.target); e.target.classList.add('go'); } }), { threshold: .4 });
   document.querySelectorAll('section h2').forEach(h => { h.innerHTML = h.textContent.split(' ').map((w, i) => `<span class="wd"><i style="--i:${i}">${w}</i></span>`).join(' '); words.observe(h); });
