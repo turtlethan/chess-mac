@@ -275,6 +275,7 @@ footer{background:var(--deep)}
 @media(max-width:640px){.trio{grid-template-columns:minmax(0,1fr)}.trio .wide{grid-column:auto}.links{gap:14px;font-size:.92rem}.links a[href="#download"]{padding:7px 13px}.brand{font-size:1.05rem;gap:8px}.brand img{width:32px;height:32px}.streak .lv{gap:7px}.streak .lv button{width:35px;height:35px}}
 @media(prefers-reduced-motion:reduce){.fish,.racer{display:none}.win{transform:none}}
 /* livelier motion */
+.pc span{display:block;line-height:1}
 #fx{position:fixed;inset:0;width:100%;height:100%;z-index:15;pointer-events:none}
 .hero h1{text-shadow:none}.wo{display:inline-block;white-space:nowrap}.hero h1 i{display:inline-block;font-style:normal}
 .anim .hero h1 .wo{animation:none}.anim .hero h1 i{animation:surface 1.15s calc(.45s + var(--i)*.032s) cubic-bezier(.16,1.25,.3,1) backwards}
@@ -493,7 +494,7 @@ function reset() {
   const back = '♜♞♝♛♚♝♞♜';
   for (let f = 0; f < 8; f++) for (const [r, c, g] of [[1, 'w', back[f]], [2, 'w', '♟'], [7, 'b', '♟'], [8, 'b', back[f]]]) {
     const el = document.createElement('div'), sq = 'abcdefgh'[f] + r;
-    el.className = 'pc ' + c; el.textContent = g + '\uFE0E'; place(el, sq); board.append(el); at[sq] = el;
+    el.className = 'pc ' + c; el.innerHTML = `<span>${g}\uFE0E</span>`; place(el, sq); board.append(el); at[sq] = el;
   }
   status.textContent = 'White to move';
 }
@@ -501,7 +502,7 @@ function shift(a, b) {
   const old = at[b]; if (old) { old.style.opacity = 0; setTimeout(() => old.remove(), 250); }
   if (old && !still && scrollY < innerHeight) { const q = old.getBoundingClientRect(); setTimeout(() => burst(q.left + q.width / 2, q.top + q.height / 2, ['#f0d55a', '#fbfbf5', '#7fb557'], 12, .55), 200); }
   at[b] = at[a]; delete at[a]; place(at[b], b);
-  if (!still) { at[b].style.zIndex = 2; at[b].animate({ scale: [1, 1.3, 1], filter: ['none', 'drop-shadow(0 12px 6px #0006)', 'none'] }, { duration: 420, easing: 'ease-in-out' }).onfinish = ev => { ev.target.effect.target.style.zIndex = ''; }; }
+  if (!still) { at[b].style.zIndex = 2; at[b].firstChild.animate({ scale: [1, 1.3, 1], filter: ['none', 'drop-shadow(0 12px 6px #0006)', 'none'] }, { duration: 420, easing: 'ease-in-out' }).onfinish = ev => { ev.target.effect.target.parentNode.style.zIndex = ''; }; }
 }
 function step() {
   if (ply >= game.length) { reset(); return; }
@@ -511,7 +512,7 @@ function step() {
   if (ply % 2 === 0) { const li = document.createElement('li'); li.innerHTML = `<i>${ply / 2 + 1}.</i><span></span><span></span>`; list.append(li); }
   list.lastChild.children[1 + ply % 2].textContent = san;
   ply++;
-  if (ply === game.length && !still) { const k = at.e8; k.animate({ rotate: ['0deg', '-14deg', '96deg', '82deg', '90deg'], translate: ['0 0', '0 0', '0 14%', '0 14%', '0 14%'] }, { duration: 1100, delay: 350, easing: 'ease-in', fill: 'forwards' }); setTimeout(celebrate, 900); }
+  if (ply === game.length && !still) { const k = at.e8.firstChild; k.animate({ rotate: ['0deg', '-14deg', '96deg', '82deg', '90deg'], translate: ['0 0', '0 0', '0 14%', '0 14%', '0 14%'] }, { duration: 1100, delay: 350, easing: 'ease-in', fill: 'forwards' }); setTimeout(celebrate, 900); }
   status.textContent = ply === game.length ? 'Checkmate' : ply % 2 ? 'Black to move' : 'White to move';
 }
 // Checkmate: what the app does when you win
