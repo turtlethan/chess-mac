@@ -1,12 +1,20 @@
 {
   "notes" : [
-    "200 more secret achievements, so there are now 213 to find",
-    "Tidier settings: everything is sorted into tabs, and you can search",
-    "Game found alert: a sound, and Chess.mac comes to the front when your game starts while you're in another app",
-    "Connection and battery check: a small warning in the top bar before you play, never during a game",
-    "A shorter Options menu, and Command-comma opens all settings"
+    "Decorate your tank: put in kelp, rocks, a castle, a shipwreck and more, and drag them where you want",
+    "Turtle birthday: a party with cake and a present every year on the day your turtle hatched",
+    "Desktop turtle: your turtle can walk along the bottom of your screen while you're not playing. Turn it on in the settings",
+    "Best time to play: see the hours and days you win most",
+    "Game of the month: vote for your best win and keep it on your shelf",
+    "The Dock icon shows how many Daily games wait for you, and your turtle waves",
+    "Backup file: save your turtle, shells and secrets, and restore them on another computer",
+    "Turtle adventures: send your turtle on a trip and it brings back shells, and sometimes a treasure for your tank",
+    "Guestbook: sign a friend's guestbook with a stamp when you visit, and read your own",
+    "Friend streaks: see how many days in a row you've played the same friend",
+    "Warm-up: 3 quick puzzles before your first game of the day",
+    "Your turtle, with its color and hat, is now the picture in your Discord status",
+    "Turtle screen saver: your turtle and its tank while your Mac rests. Add it from the Turtle menu"
   ],
-  "sha256" : "f16d69bd891a18efa6064e35fab391e3e75f1795f927ed573b678e2a3bcaf553",
-  "size" : 2571996,
-  "version" : "1.39"
+  "sha256" : "ea6d410705bb3c3663d3cc768e9bfc40ff3d593dd0de126907d6e04d2e9a743b",
+  "size" : 4243620,
+  "version" : "1.40"
 }
