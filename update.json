@@ -1,11 +1,14 @@
 {
   "notes" : [
-    "Challenge animations: swords clash when someone challenges you, a paper plane carries off the ones you send, and accepting, declining and canceling each have their own",
-    "Rating goals for every mode: set a different one for Rapid, Blitz and Bullet, and see them all in the settings",
-    "Profile badges have an icon: a laptop for Chess.mac and a desktop screen for Chess.pc",
-    "turtlethan's badge says Owner of Chess.pc and Chess.mac"
+    "Pet turtle: hatch an egg, name your turtle, feed it and watch it grow as you play. It naps while you're away",
+    "Turtle Shop: earn shells with wins, puzzles and quests, and spend them on colors, hats, trails and homes. No real money",
+    "Season pass: free, new every month, with 30 levels and a special turtle at the end",
+    "Chess Wrapped: your month as a little show, with a picture to share",
+    "Themes for the whole app: Ocean, Midnight, Candy and Lava",
+    "A Turtle menu with everything for your turtle in one place",
+    "All of it stays the same on your linked computers"
   ],
-  "sha256" : "7312ff663bc7baffd8cdc8b2d774f693ba58b6e739d6b41682479564fba4ace6",
-  "size" : 1914842,
-  "version" : "1.35"
+  "sha256" : "0a0740a232b103d4db6175e2a6469743be94162fdb68a72e54c1be0fd1393e1f",
+  "size" : 2261422,
+  "version" : "1.36"
 }
