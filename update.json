@@ -1,15 +1,9 @@
 {
   "notes" : [
-    "Turtle Race: every win moves your turtle in a weekly race against your friends. They only need a Chess.com username",
-    "Secret achievements: 13 hidden badges to find",
-    "Seasonal events, with hats you keep if you win a game during one, and falling snow, hearts or pumpkins",
-    "A desktop widget with your rating, streak and today's quests",
-    "The buttons on the home and play pages, like 3 min and Start Game, bounce when you press them",
-    "The first-launch tour shows quests, hats, friend alerts and the share card",
-    "Your opponent's win rate is shorter: just the percentage",
-    "Fixed: Nothing covers the board when an online game starts anymore: the VS animation is gone"
+    "Link with Chess.pc or another Mac: your favorites, nicknames, hats, quests, secrets, race, rating goal and win celebration stay the same on both",
+    "Profiles show when someone uses Chess.pc"
   ],
-  "sha256" : "f079637da65dc8273a96a578c35871b5aedf4f8a74aa8175c80831b9c82d1d22",
-  "size" : 1738327,
-  "version" : "1.33"
+  "sha256" : "3d41d45b7c5d8161ca1bd6a453466d2cb980254fd30e5bde5a9fc1f877cc56a9",
+  "size" : 1880304,
+  "version" : "1.34"
 }
