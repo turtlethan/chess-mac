@@ -1,12 +1,8 @@
 {
   "notes" : [
-    "Rare turtles: big moments like 5 wins in a row or a brilliant move bring you eggs, with 8 rare turtles to hatch, name and collect",
-    "Visit your friends' turtles and leave them a snack. Yours can only be visited if you turn that on",
-    "Turtle reactions: the menu bar turtle cheers when you win, hides in its shell when you lose and dances to your music. It holds still during games",
-    "Your turtles and their names stay the same on your linked computers",
-    "Fixed: The desktop widget's turtle now changes when you pick a new color"
+    "Fixed: On linked computers, a rare turtle you picked on one now shows up on the other right after it updates"
   ],
-  "sha256" : "0b14eba4332ddcab38876bb29cb8102d37115e56aeb0e465c939add746909671",
-  "size" : 2432653,
-  "version" : "1.37"
+  "sha256" : "cfaa7657be7e6e92a90c9eb28b9240c7b1d113f26ed8e8b600515333b4c26eaa",
+  "size" : 2432967,
+  "version" : "1.38"
 }
