@@ -1,8 +1,10 @@
 {
   "notes" : [
-    "Lichess sounds: pick the standard Lichess set, Piano, NES, SFX or Futuristic, or a new wooden set, in Chess.com's own sound menu under Board & Pieces"
+    "Fixed: Your turtle now shows in the streak menu instead of the flame",
+    "Fixed: Click your turtle by the streak or in its menu and it does a full flip, without turning back halfway",
+    "Fixed: You can switch back to Chess.com's own sounds after picking a Lichess set"
   ],
-  "sha256" : "a1a87449976acd3dcc3b245309ef70402e39ae5ce2d80ce6abd2e36d67181f65",
-  "size" : 4998705,
-  "version" : "1.42"
+  "sha256" : "8ca94ab2fa0c6138e44a979ba7784223214264412e0ba8b0b8a911841bd90a3f",
+  "size" : 5002676,
+  "version" : "1.43"
 }
