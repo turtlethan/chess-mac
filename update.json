@@ -1,8 +1,12 @@
 {
   "notes" : [
-    "Fixed: On linked computers, a rare turtle you picked on one now shows up on the other right after it updates"
+    "200 more secret achievements, so there are now 213 to find",
+    "Tidier settings: everything is sorted into tabs, and you can search",
+    "Game found alert: a sound, and Chess.mac comes to the front when your game starts while you're in another app",
+    "Connection and battery check: a small warning in the top bar before you play, never during a game",
+    "A shorter Options menu, and Command-comma opens all settings"
   ],
-  "sha256" : "cfaa7657be7e6e92a90c9eb28b9240c7b1d113f26ed8e8b600515333b4c26eaa",
-  "size" : 2432967,
-  "version" : "1.38"
+  "sha256" : "f16d69bd891a18efa6064e35fab391e3e75f1795f927ed573b678e2a3bcaf553",
+  "size" : 2571996,
+  "version" : "1.39"
 }
