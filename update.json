@@ -1,8 +1,8 @@
 {
   "notes" : [
-    "The turtle app icon is now your own turtle, with its color or rare kind and its hat. It changes when your turtle does"
+    "Lichess sounds: pick the standard Lichess set, Piano, NES, SFX or Futuristic, or a new wooden set, in Chess.com's own sound menu under Board & Pieces"
   ],
-  "sha256" : "af8f2a35c7699dbaa281677fc49e7106bc0f4405484e9d061bdc3f41c73cd9b6",
-  "size" : 4252614,
-  "version" : "1.41"
+  "sha256" : "a1a87449976acd3dcc3b245309ef70402e39ae5ce2d80ce6abd2e36d67181f65",
+  "size" : 4998705,
+  "version" : "1.42"
 }
