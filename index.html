@@ -196,8 +196,8 @@ html:not(.anim) .story div:not(:first-child),html:not(.anim) .skins div:not(:fir
 .mbar{display:flex;align-items:center;gap:13px;justify-content:flex-end;background:#f2f2f0;color:#1f2937;border-radius:7px;padding:5px 12px;font-size:.8rem;font-weight:600}.mbar b{margin-right:auto}.mbar svg{width:32px;animation:bob 1.6s ease-in-out infinite alternate}@keyframes bob{from{transform:translateY(-1.5px)}to{transform:translateY(1.5px)}}
 .mdrop{margin:7px 46px 0 auto;width:170px;background:#262522;border-radius:9px;padding:10px 12px;font-size:.78rem;color:var(--dim)}.mdrop b{display:block;color:#fff;font-size:.9rem}
 .face{position:relative;width:46px;height:46px;border-radius:50%;background:#a855f7;color:#fff;display:grid;place-items:center;font-weight:800;flex:none}.face::after{content:"";position:absolute;right:-2px;bottom:-2px;width:13px;height:13px;border-radius:50%;background:#81b64c;border:3px solid var(--deep);animation:on 3.4s ease-in-out infinite}@keyframes on{0%,18%{background:#777}26%{background:#81b64c;scale:1.5}34%,100%{background:#81b64c;scale:1}}
-.race{display:grid;gap:10px;margin-top:20px}.racing{margin:20px 0}.lane{position:relative;height:62px;border-radius:14px;background:linear-gradient(90deg,#12506b,#1f7f93);overflow:hidden;color:#fff}.lane b{position:absolute;left:20px;top:0;line-height:62px;font-size:16px}.lane em{position:absolute;top:0;right:16px;line-height:62px;font-style:normal;font-weight:800;font-size:19px;width:26px;text-align:center}.lane::after{content:"";position:absolute;right:52px;top:0;bottom:0;width:14px;background:conic-gradient(#fff 25%,#1b1a19 0 50%,#fff 0 75%,#1b1a19 0) 0 0/14px 14px;opacity:.75}
-.lane i{position:absolute;left:110px;right:140px;top:9px;bottom:9px;transform:translateX(calc(var(--w)*100%));animation:swim var(--t) cubic-bezier(.3,.1,.2,1)}.lane svg{height:44px;display:block;animation:bob 1.6s ease-in-out infinite alternate}@keyframes swim{from{transform:none}}@keyframes bob{from{transform:translateY(-2px)}to{transform:translateY(2px)}}
+.race{display:grid;gap:10px;margin-top:20px}.racing{margin:20px 0}.race .lane{position:relative;height:62px;border-radius:14px;background:linear-gradient(90deg,#12506b,#1f7f93);overflow:hidden;color:#fff}.race .lane b{position:absolute;left:20px;top:0;line-height:62px;font-size:16px}.race .lane em{position:absolute;top:0;right:16px;line-height:62px;font-style:normal;font-weight:800;font-size:19px;width:26px;text-align:center}.race .lane::after{content:"";position:absolute;right:52px;top:0;bottom:0;width:14px;background:conic-gradient(#fff 25%,#1b1a19 0 50%,#fff 0 75%,#1b1a19 0) 0 0/14px 14px;opacity:.75}
+.race .lane i{position:absolute;left:110px;right:140px;top:9px;bottom:9px;transform:translateX(calc(var(--w)*100%));animation:swim var(--t) cubic-bezier(.3,.1,.2,1)}.race .lane svg{height:44px;display:block;animation:bob 1.6s ease-in-out infinite alternate}@keyframes swim{from{transform:none}}@keyframes bob{from{transform:translateY(-2px)}to{transform:translateY(2px)}}
 .badges{display:flex;gap:10px;justify-content:space-between}.badges>span{position:relative;width:48px;height:48px;border-radius:50%;background:#45433f;color:#8f8d89;display:grid;place-items:center;font-weight:800;font-size:19px}.badges s{text-decoration:none}.badges .got b{position:absolute;inset:0;border-radius:50%;background:#ffb020;color:#fff;display:grid;place-items:center;font-size:24px;animation:found 5s ease-in-out infinite}@keyframes found{0%,30%{transform:scale(0)}38%{transform:scale(1.2)}44%,92%{transform:none}100%{transform:scale(0)}}
 .snow{position:relative;overflow:hidden;display:grid;place-items:center}.snow svg{width:116px}.snow u{position:absolute;top:0;width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:.75;animation:flake var(--d) linear infinite}@keyframes flake{from{transform:translateY(-12px)}to{transform:translateY(130px)}}.h3{animation:hat3 9s linear infinite}@keyframes hat3{0%{opacity:1;transform:translateY(-14px)}2%,33.2%{opacity:1;transform:none}33.3%,100%{opacity:0;transform:none}}
 .pair{display:flex;flex-wrap:wrap;gap:22px 32px;align-items:center;justify-content:space-between;margin-top:22px}.pair ol{flex:1 1 300px;margin:0;padding-left:1.3em;color:var(--dim);line-height:1.7}.pair ol b{color:var(--text)}.pair .btn{font-size:1.05rem;padding:14px 26px}
@@ -205,7 +205,7 @@ html:not(.anim) .story div:not(:first-child),html:not(.anim) .skins div:not(:fir
 .linked{margin-top:20px}.link{display:flex;align-items:center;justify-content:center;gap:clamp(10px,4vw,34px);margin-top:20px;padding:22px 16px;border-radius:14px;background:linear-gradient(90deg,#1d5fa8,#3f93d8);overflow:hidden;color:#fff}.link div{text-align:center}.link span{display:block;width:clamp(84px,24vw,132px);padding:14px 12px;border-radius:10px;border:4px solid #fff;background:#0f2f52}.link svg{display:block;width:100%}.link small{display:block;margin-top:8px;font-weight:700;color:#fff}.link u{position:relative;flex:0 1 150px;height:66px;text-decoration:none}.link u i{position:absolute;left:50%;top:0;font-style:normal;font-size:20px;line-height:22px;margin-left:-10px;color:#ffd43b}.link u i:nth-child(2){top:22px;color:#ff9ccb}.link u i:nth-child(3){top:44px;color:#c3ef8c}
 @media(prefers-reduced-motion:no-preference){.link u i{animation:swap 2.4s ease-in-out infinite alternate}.link u i:nth-child(2){animation-direction:alternate-reverse;animation-duration:2s}.link u i:nth-child(3){animation-duration:2.8s}}@keyframes swap{from{transform:translateX(-46px)}to{transform:translateX(46px)}}
 .wid{display:flex;gap:18px;align-items:center;background:linear-gradient(#383c33,#21201f);border-radius:16px;padding:12px 16px}.wid svg{width:58px;display:block}.wid b{display:block;font-size:21px;line-height:1.2}.wid span{font-size:12px;color:var(--mut,#aaa)}.bars3{flex:1;display:grid;gap:12px}.bars3 i{height:7px;border-radius:4px;background:#ffffff22;position:relative;overflow:hidden}.bars3 i::after{content:"";position:absolute;inset:0;background:#81b64c;border-radius:4px;transform:translateX(calc(var(--p)*100% - 100%));animation:fill3 1.2s ease-out}@keyframes fill3{from{transform:translateX(-100%)}}
-@media(max-width:520px){.lane i{left:84px;right:128px}.lane svg{height:36px;margin-top:4px}}
+@media(max-width:520px){.race .lane i{left:84px;right:128px}.race .lane svg{height:36px;margin-top:4px}}
 /* water above the download section */
 .water{position:relative;height:150px;margin-bottom:-1px;overflow:hidden}.water .wv{position:absolute;left:-240px;right:-240px;bottom:-3px;height:70px;background:var(--deep);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 70' preserveAspectRatio='none'%3E%3Cpath d='M0 26Q60 0 120 26T240 26V68H0Z'/%3E%3C/svg%3E") 0 0/240px 70px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 70' preserveAspectRatio='none'%3E%3Cpath d='M0 26Q60 0 120 26T240 26V68H0Z'/%3E%3C/svg%3E") 0 0/240px 70px repeat-x;animation:wave 6s linear infinite}
 .water .wv.x{background:#2b6f7d;opacity:.55;bottom:16px;animation-duration:9s;animation-direction:reverse}@keyframes wave{to{transform:translateX(240px)}}
@@ -215,15 +215,100 @@ html:not(.anim) .story div:not(:first-child),html:not(.anim) .skins div:not(:fir
 @media(max-width:860px){.hero,.row,.get{grid-template-columns:minmax(0,1fr);gap:40px}.hero{padding:24px 0 64px}.trio,.three{grid-template-columns:minmax(0,1fr)}section{padding:64px 0}.pond{height:270px}.sky .glowy{right:-30%}}
 @media(max-width:520px){.player .by,.win .tm,.demo .bars,.demo .of{display:none}.demo{padding:12px}.demo .player{font-size:11px;gap:7px}.demo .cover{width:26px;height:26px}.win{grid-template-columns:minmax(0,1fr);padding:12px}.moves{display:none}.side{flex-direction:row;justify-content:space-between}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.sea,.water .by2{display:none}}
+/* the sea: one WebGL scene behind the opening and the ending. Sections between them cover it */
+@property --t0{syntax:"<color>";inherits:true;initial-value:#c9ff8a}@property --t1{syntax:"<color>";inherits:true;initial-value:#4fc451}@property --t2{syntax:"<color>";inherits:true;initial-value:#12703c}@property --t3{syntax:"<color>";inherits:true;initial-value:#a9e07a}@property --t4{syntax:"<color>";inherits:true;initial-value:#6dff7a}
+html{background:linear-gradient(#1d4a45,#12211d 70%) fixed;scroll-padding-top:80px}body{background:none}
+#deep{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+section{background:var(--bg);padding:120px 0;margin-top:-1px;position:relative}.water{margin-top:-1px!important}.alt{background:var(--deep)}
+h2{font-size:clamp(2.2rem,4.6vw,3.9rem);letter-spacing:-.03em;line-height:1.02}
+nav{position:fixed;z-index:20;top:0;left:0;right:0;padding:12px max(20px,calc(50vw - 560px));transition:background .3s}
+nav.on{background:#171c18f2}
+.links{align-items:center}.links a[href="#download"]{background:var(--green);color:#14200c;padding:8px 18px;border-radius:10px;font-weight:800}.links a[href="#download"]:hover{background:#90c568;color:#14200c}
+.trail{position:absolute;left:0;right:0;bottom:0;height:3px;transform-origin:0 0;transform:scaleX(0);background:var(--green)}
+.racer{position:absolute;left:0;bottom:-10px;width:36px;opacity:0;transition:opacity .3s}.on .racer{opacity:1}.racer svg{display:block;width:100%}
+.hero{display:block;text-align:center;padding:clamp(120px,17vh,170px) 0 130px}
+.hero h1{font-size:clamp(3rem,8.4vw,7.4rem);letter-spacing:-.045em;line-height:.94;max-width:10.5em;margin:auto;text-shadow:0 6px 40px #06201c99}
+.hero p{margin:26px auto 30px;font-size:clamp(1.08rem,1.6vw,1.3rem);max-width:34em;color:#e6eee0;text-shadow:0 1px 14px #06201c}
+.hero small{color:#d3decd;text-shadow:0 1px 10px #06201c}
+.hero .btn,.get .btn{font-size:1.35rem;padding:19px 40px;border-radius:16px}
+.hero::after{content:"";position:absolute;z-index:0;left:calc(50% - 50vw);width:100vw;bottom:0;height:420px;background:linear-gradient(transparent,var(--deep));pointer-events:none}
+.stage{width:min(900px,100%);margin:clamp(44px,7vh,76px) auto 0;perspective:1500px;text-align:left}
+.win{border-radius:22px;border-color:#ffffff2b;box-shadow:0 60px 120px #000a,0 0 120px #7fb55726;transform:rotateX(26deg) scale(.94);transform-origin:50% 0}
+.fish{position:absolute!important;inset:0 calc(50% - 50vw);z-index:0!important;overflow:hidden;pointer-events:none}
+.fish div{position:absolute;left:0;top:var(--y);width:var(--z);animation:sail var(--t) var(--w) linear infinite}.fish svg{display:block;width:100%;overflow:visible;animation:bank 3.4s ease-in-out infinite alternate}
+.fish .fp{transform-box:fill-box;transform-origin:70% 5%;animation:flip .9s ease-in-out infinite alternate}
+@keyframes sail{from{transform:translateX(-260px)}to{transform:translateX(calc(100vw + 60px))}}@keyframes bank{from{transform:translateY(16px) rotate(4deg)}to{transform:translateY(-16px) rotate(-7deg)}}
+/* cards */
+.card{border-radius:24px;position:relative;box-shadow:inset 0 1px 0 #ffffff14}
+.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),#cdf5a61f,transparent 65%)}
+@media(hover:hover){.card:hover{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-6px);box-shadow:inset 0 1px 0 #ffffff22,0 30px 60px #0007}.card:hover::after{opacity:1}}
+.card h3{font-size:1.42rem;letter-spacing:-.02em}
+.card,.three .card,.pet .three .card{--g:#7fb557;display:flex;flex-direction:column;background:radial-gradient(130% 120% at 100% 0,color-mix(in srgb,var(--g) 42%,transparent),transparent 62%),#2b2f2a}
+.card>.demo{margin-top:auto;transform:translateY(0)}.card>p{margin-bottom:22px}.card.rare,.card.racing,.card.linked{display:block}
+.pet .three .card,.pet .rare{background:radial-gradient(130% 120% at 100% 0,color-mix(in srgb,var(--g) 42%,transparent),transparent 62%),#17333e}
+.three .card:nth-child(2),.trio .card:nth-child(5n+2){--g:#2f9bff}.three .card:nth-child(3),.trio .card:nth-child(5n+3){--g:#ff7a3c}.trio .card:nth-child(5n+4){--g:#a05cff}.trio .card:nth-child(5n){--g:#ff5fa8}.card.rare{--g:#a05cff}.card.racing{--g:#1fb5c9}
+.lanes{gap:18px}.lanes .lane{border-radius:20px;padding:16px 20px 18px;box-shadow:inset 0 1px 0 #ffffff14}.lanes .track{height:92px;margin-top:10px;border-radius:12px;background:conic-gradient(var(--sq-d) 25%,var(--sq-l) 0 50%,var(--sq-d) 0 75%,var(--sq-l) 0) 0 0/92px 92px}.lanes .track span{font-size:78px;line-height:92px;width:92px;text-align:center;color:#20251e}
+.trio .wide .icons{justify-content:space-around;padding:20px}.trio .wide .icons img{flex-basis:78px;width:78px}
+.trio .wide .player{font-size:clamp(11px,1.5vw,18px);gap:12px}.trio .wide .cover{width:46px;height:46px}
+.trio{grid-template-columns:repeat(3,minmax(0,1fr))}.trio .wide{grid-column:span 2}
+/* the streak turtle fills the screen and grows as you scroll */
+.streak{overflow:clip;padding:0 0 120px;background:radial-gradient(circle at 72% 420px,color-mix(in srgb,var(--t2) 70%,#1a1c19),#1a1c19 900px);transition:--t0 .6s,--t1 .6s,--t2 .6s,--t3 .6s,--t4 .6s}
+.hold{min-height:100vh;display:grid;align-items:center;padding:90px 0 40px}
+.anim .dive{height:420vh}.anim .hold{position:sticky;top:0;height:100vh;height:100svh;min-height:0;overflow:clip;background:radial-gradient(circle at 72% 50%,color-mix(in srgb,var(--t1) 48%,#1a1c19),color-mix(in srgb,var(--t2) 38%,#1a1c19) 46%,#1a1c19 88%)}
+.streak .row{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.streak .pond{height:min(620px,70vh)}.streak .cool{width:min(600px,96%)}.pond::before{width:1500px;height:1500px;left:calc(50% - 750px);top:calc(50% - 750px)}
+.days{display:flex;align-items:baseline;gap:14px;font-size:clamp(1.2rem,2vw,1.7rem);margin-top:30px}.days b{font-size:clamp(5rem,12vw,10.5rem);line-height:.85;letter-spacing:-.06em;color:var(--t0)}
+.streak .three{margin-top:0;padding-top:90px}
+/* pet */
+.pet{background:linear-gradient(#1a1c19,#0f4252 22%,#0b2a37 70%,var(--bg))}.pet .row{grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr)}
+.tank{height:clamp(300px,42vw,500px);border-radius:32px;box-shadow:0 50px 110px #0009,inset 0 0 0 1px #ffffff30}.tank .me{width:min(360px,58%)}
+@keyframes bubble{from{transform:translateY(0)}to{transform:translateY(-540px)}}
+.kinds svg{filter:drop-shadow(0 18px 14px #0007)}
+/* ending */
+.water{height:170px;margin:0}.water .wv,.water .wv.x{left:-240px;right:-240px;top:0;bottom:0;height:auto;background:var(--bg);opacity:1;-webkit-mask:var(--m) 0 0/240px 100% repeat-x;mask:var(--m) 0 0/240px 100% repeat-x;--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 170' preserveAspectRatio='none'%3E%3Cpath d='M0 0H240V118Q180 146 120 118T0 118Z'/%3E%3C/svg%3E")}
+.water .wv.x{background:#2f8791;opacity:.6;top:16px;bottom:-16px}.water .by2{bottom:40px;z-index:2}
+#download{background:none;padding:60px 0 130px!important}
+.get{background:#131b17e8;border-radius:36px;padding:clamp(26px,5vw,64px);box-shadow:0 60px 120px #0008,inset 0 0 0 1px #ffffff1f}.get h2{font-size:clamp(2.6rem,6vw,5rem)}
+footer{background:var(--deep)}
+@media(max-width:1000px){.trio{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.row,.streak .row,.pet .row,.get{grid-template-columns:minmax(0,1fr)}section{padding:80px 0}.streak{padding:0 0 80px}.streak .row{gap:8px}.streak .pond{height:34vh;order:-1}.streak .cool{width:min(330px,82%)}.hold{padding:70px 0 20px}.fish.far div:first-child{display:none}.days{margin-top:14px}.lv{margin-top:18px}.streak .three{padding-top:50px}}
+@media(max-width:640px){.trio{grid-template-columns:minmax(0,1fr)}.trio .wide{grid-column:auto}.links{gap:14px;font-size:.92rem}.links a[href="#download"]{padding:7px 13px}.brand{font-size:1.05rem;gap:8px}.brand img{width:32px;height:32px}.streak .lv{gap:7px}.streak .lv button{width:35px;height:35px}}
+@media(prefers-reduced-motion:reduce){.fish,.racer{display:none}.win{transform:none}}
+/* livelier motion */
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:15;pointer-events:none}
+.hero h1{text-shadow:none}.wo{display:inline-block;white-space:nowrap}.hero h1 i{display:inline-block;font-style:normal}
+.anim .hero h1 .wo{animation:none}.anim .hero h1 i{animation:surface 1.15s calc(.45s + var(--i)*.032s) cubic-bezier(.16,1.25,.3,1) backwards}
+@keyframes surface{from{transform:translateY(1.1em) rotate(16deg) scale(.6);opacity:0}45%{opacity:1}}
+.anim .hero p{animation-delay:1.15s}.anim .hero .btn{animation-delay:.95s}.anim .hero small{animation-delay:1.3s}.anim .stage{animation:launch 1.5s 1s cubic-bezier(.16,1.08,.3,1) backwards}
+@keyframes launch{from{transform:translateY(420px) rotate(-5deg) scale(.7);opacity:0}30%{opacity:1}}
+.wd{display:inline-block;overflow:clip;overflow-clip-margin:.08em;padding-bottom:.12em;margin-bottom:-.12em}.wd i{display:inline-block;font-style:normal;transform:translateY(125%) rotate(9deg);transform-origin:0 100%;transition:transform .95s cubic-bezier(.16,1.12,.3,1) calc(var(--i)*.075s)}.go .wd i{transform:none}
+.rv{transition:transform 1.05s cubic-bezier(.16,1.14,.3,1) var(--d,0s),opacity .45s ease-out var(--d,0s)}
+.rv.a{transform:perspective(1100px) translateY(110px) rotateX(-34deg) scale(.92)}.rv.b{transform:perspective(1100px) translate(-90px,70px) rotateY(38deg) rotate(-4deg)}.rv.c{transform:perspective(1100px) translate(90px,70px) rotateY(-38deg) rotate(4deg)}.rv.e{transform:perspective(1100px) translateY(60px) rotateY(80deg)}.rv.g{transform:perspective(1100px) translateY(120px) scale(.7) rotate(5deg)}
+.rv.in{opacity:1;transform:none}
+.card.rv>*{opacity:0;translate:0 26px;transition:opacity .5s calc(var(--d,0s) + .22s),translate .8s cubic-bezier(.16,1.2,.3,1) calc(var(--d,0s) + .22s)}.card.rv>:nth-child(2){transition-delay:calc(var(--d,0s) + .3s)}.card.rv>:nth-child(n+3){transition-delay:calc(var(--d,0s) + .4s)}.card.rv.in>*{opacity:1;translate:0 0}
+.card{transition:transform .35s cubic-bezier(.2,1.3,.4,1),box-shadow .3s}
+.tiles{position:absolute;z-index:4;top:-1px;left:0;right:0;display:grid;grid-template-columns:repeat(var(--n,16),1fr);pointer-events:none}.tiles u{aspect-ratio:1;background:var(--deep)}
+.pet{background:linear-gradient(#14506a,#0f4252 18%,#0b2a37 70%,var(--bg));overflow:clip}.pet>.wrap{padding-top:60px}
+.pond.up .cool{animation:trick 1s cubic-bezier(.3,.1,.3,1)}
+@keyframes trick{0%{transform:none}14%{transform:translateY(22px) scale(1.14,.82)}48%{transform:translateY(-84px) rotate(-190deg) scale(.94,1.08)}78%{transform:translateY(10px) rotate(-360deg) scale(1.08,.9)}90%{transform:translateY(-6px) rotate(-360deg) scale(.98,1.03)}100%{transform:rotate(-360deg)}}
+.pond.up .ring{animation:ring 1.1s .42s ease-out both}
+.lv button{transition:transform .3s cubic-bezier(.2,1.7,.4,1),box-shadow .25s}.lv button[aria-pressed=true]{transform:scale(1.14)}
+.tank{cursor:pointer}.tank .me{will-change:translate}
+.racer svg{transition:transform .35s cubic-bezier(.2,1.5,.4,1)}
+.anim .water .by2 svg{animation:leap 3.2s cubic-bezier(.4,0,.6,1) infinite}.anim .water .by2:nth-of-type(odd) svg{animation-delay:-1.3s}
+@keyframes leap{0%,46%,100%{transform:translateY(4px) rotate(0)}54%{transform:translateY(10px) rotate(12deg)}66%{transform:translateY(-52px) rotate(-26deg)}76%{transform:translateY(-62px) rotate(4deg)}90%{transform:translateY(8px) rotate(30deg)}}
+.btn{transition:transform .28s cubic-bezier(.2,1.7,.4,1),box-shadow .2s,background .15s}@media(hover:hover){.btn:hover{transform:translateY(-3px) scale(1.035);box-shadow:0 8px 0 var(--green-lo),0 18px 34px #0005}}.btn:active{transform:translateY(4px) scale(.98);box-shadow:0 1px 0 var(--green-lo)}
+@media(max-width:860px){.pet>.wrap{padding-top:40px}}
+@media(prefers-reduced-motion:reduce){.tiles{display:none}}
 </style>
 </head>
 <body>
+<canvas id="deep" aria-hidden="true"></canvas>
+<nav><a class="brand" href="#"><img src="icon.png" alt="">Chess.mac</a><span class="links"><a href="https://discord.gg/kj8GUYFAET">Discord</a><a href="#download">Download</a></span><i class="trail" aria-hidden="true"></i><i class="racer" aria-hidden="true"></i></nav>
 <div class="wrap">
-  <nav><a class="brand" href="#"><img src="icon.png" alt="">Chess.mac</a><span class="links"><a href="https://discord.gg/kj8GUYFAET">Discord</a><a href="#download">Download</a></span></nav>
   <header class="hero">
-    <div class="sky" aria-hidden="true"><div class="glowy"></div><i style="left:3%;top:12%;--s:120px;--t:9s;animation-delay:-2s">&#9822;&#xFE0E;</i><i style="left:17%;top:68%;--s:90px;--t:12s;animation-delay:-5s">&#9820;&#xFE0E;</i><i style="left:31%;top:4%;--s:80px;--t:10s;animation-delay:-1s">&#9823;&#xFE0E;</i><i style="left:44%;top:58%;--s:130px;--t:14s;animation-delay:-8s">&#9819;&#xFE0E;</i><i style="left:57%;top:10%;--s:95px;--t:11s;animation-delay:-3s">&#9821;&#xFE0E;</i><i style="left:70%;top:74%;--s:110px;--t:13s;animation-delay:-6s">&#9822;&#xFE0E;</i><i style="left:82%;top:6%;--s:90px;--t:9s;animation-delay:-4s">&#9818;&#xFE0E;</i><i style="left:92%;top:46%;--s:130px;--t:15s;animation-delay:-7s">&#9820;&#xFE0E;</i></div>
     <div>
-      <h1><span style="animation-delay:0.00s">Your</span> <span style="animation-delay:0.07s">board,</span> <span style="animation-delay:0.14s">in</span> <span style="animation-delay:0.21s">its</span> <span style="animation-delay:0.28s">own</span> <span style="animation-delay:0.35s">window.</span></h1>
+      <h1 id="top">Your board, in its own window.</h1>
       <p>Chess.mac is a free Mac app for playing on Chess.com. No tabs and no address bar, just the game at your screen's full speed.</p>
       <a class="btn" href="downloads/Chess.mac.dmg" download>Download for Mac</a>
       <small>Unofficial and not made by Chess.com. Needs macOS 13 or later. On Windows? <a href="https://turtlethan.github.io/chess-pc/">Get Chess.pc</a>.</small>
@@ -245,12 +330,14 @@ html:not(.anim) .story div:not(:first-child),html:not(.anim) .skins div:not(:fir
   </div>
 </div></section>
 
-<section class="streak" id="streak" data-live><div class="wrap">
+<section class="streak" id="streak" data-live><div class="tiles" aria-hidden="true"></div><div class="dive" id="dive"><div class="hold"><div class="wrap">
   <div class="row">
-    <div><h2>A turtle that grows with your streak</h2><p>Turn on Turtle Streak and a turtle takes over from the fire on your home page. The longer your streak, the cooler it gets. Pick a level to see it.</p>
+    <div><h2>A turtle that grows with your streak</h2><p>Turn on Turtle Streak and a turtle takes over from the fire on your home page. The longer your streak, the cooler it gets. Keep scrolling to watch it grow.</p>
       <div class="days" id="days" aria-live="off">1 day</div><div class="lv" id="lv" role="group" aria-label="Turtle levels"></div></div>
     <div class="pond" id="pond"><div class="ring"></div><svg class="cool" viewBox="0 0 82 66" aria-hidden="true"><defs><linearGradient id="ts" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" style="stop-color:var(--t0)"/><stop offset=".38" style="stop-color:var(--t1)"/><stop offset="1" style="stop-color:var(--t2)"/></linearGradient></defs><g class="sw"><g style="fill:var(--t3)"><path class="fl f1" style="animation-delay:-.3s;filter:brightness(.72)" d="M43 39C52 41 60 49 60 60C50 59 41 51 39 41Z"/><path d="M12 38L1 45L13 45Z"/><path d="M50 44C57 46 62 42 64 37L58 25C54 28 50 32 48 36Z"/><circle cx="66" cy="27" r="10.5"/></g><rect x="11" y="38" width="45" height="8" rx="4" fill="#fff3cf"/><path fill="url(#ts)" d="M8 40C8 21 20 10 33 10C46 10 57 21 57 40Z"/><path style="fill:var(--t2)" fill-opacity=".55" d="M42.5 26.0L37.8 33.6L28.2 33.6L23.5 26.0L28.2 18.4L37.8 18.4Z"/><path class="hx" style="fill:var(--t4);stroke:var(--t0);animation-delay:0.0s" fill-opacity=".28" stroke-width="1.3" stroke-linejoin="round" d="M42.5 26.0L37.8 33.6L28.2 33.6L23.5 26.0L28.2 18.4L37.8 18.4Z"/><path style="fill:var(--t2)" fill-opacity=".55" d="M23.0 32.0L19.8 37.2L13.2 37.2L10.0 32.0L13.2 26.8L19.8 26.8Z"/><path class="hx" style="fill:var(--t4);stroke:var(--t0);animation-delay:0.35s" fill-opacity=".28" stroke-width="1.3" stroke-linejoin="round" d="M23.0 32.0L19.8 37.2L13.2 37.2L10.0 32.0L13.2 26.8L19.8 26.8Z"/><path style="fill:var(--t2)" fill-opacity=".55" d="M56.0 32.0L52.8 37.2L46.2 37.2L43.0 32.0L46.2 26.8L52.8 26.8Z"/><path class="hx" style="fill:var(--t4);stroke:var(--t0);animation-delay:0.7s" fill-opacity=".28" stroke-width="1.3" stroke-linejoin="round" d="M56.0 32.0L52.8 37.2L46.2 37.2L43.0 32.0L46.2 26.8L52.8 26.8Z"/><rect x="5" y="37" width="55" height="5.5" rx="2.75" style="fill:var(--t1)"/><path fill="#fff" opacity=".3" d="M14 27C18 17 26 13 34 13C27 16 20 21 17 29Z"/><path fill="none" stroke="#1b2a20" stroke-width="1.5" stroke-linecap="round" d="M67 34Q71 35 73.5 31.5"/><path fill="#101318" d="M57 21.500L76.500 21.500Q78 22 77.500 24.500Q76.500 30 72.500 30Q69 30 68.300 25.500L67.300 25.500Q66.300 30.300 62 30.300Q58.500 30 57.800 24.500Z"/><path style="fill:var(--t4)" opacity=".65" d="M60 23L65.500 23L61.500 28.500Q60 27 60 23ZM70.500 23L75.500 23L72 28.300Q70.500 26.500 70.500 23Z"/><g style="fill:var(--t3)"><path class="fl f2" d="M22 40C20 49 13 55 5 55C6 47 11 41 16 39Z"/><path class="fl f1" d="M49 40C50 51 43 61 30 63C31 53 35 44 41 39Z"/></g></g></svg></div>
   </div>
+</div></div></div>
+<div class="wrap">
   <div class="three">
     <div data-live class="card"><h3>Your session, summed up</h3><p>Quit after playing and see your wins, losses, time played and rating change.</p><div class="demo" aria-hidden="true"><div class="score"><div><b style="color:#81b64c" data-n="5">5</b>Wins</div><div><b data-n="1">1</b>Draw</div><div><b style="color:#e0605a" data-n="2">2</b>Losses</div></div><svg class="trend" viewBox="0 0 200 44" preserveAspectRatio="none"><path pathLength="1" d="M5 36L38 24L70 32L104 16L134 21L164 9L195 5"/></svg></div></div>
     <div data-live class="card"><h3>Someone to stop the tilt</h3><p>Lose 3 in a row and a turtle swims in to suggest a break. You can switch it off.</p><div class="demo ask" aria-hidden="true"><svg viewBox="-60 -34 130 72"><path fill="#86b355" d="M28-2c6 14 0 26-14 34C10 22 12 10 18 0z"/><path fill="#a8cf73" d="M-40 2l-17 7 19 2zM30 12c8 2 14 0 18-7l-2-14-18 5z"/><ellipse cx="53" cy="-3" rx="13" ry="10.500" fill="#a8cf73"/><rect x="-43" y="2" width="82" height="14" rx="7" fill="#f0e2b0"/><path fill="#81b64c" d="M-47 8C-44-18-22-32 0-32S40-18 43 8z"/><path fill="#5d9948" d="M-49 5h94v6h-94zM10-13L4-3H-8l-6-10 6-10H4zM-15-7l-5 8h-10l-5-8 5-8h10zM31-7l-5 8H16l-5-8 5-8h10z"/><circle cx="57" cy="-5" r="3" fill="#20301a"/><path fill="#a8cf73" d="M24 9C22 28 10 40-6 38-2 26 4 16 10 8zM-26 9c-1 12-8 19-18 18 1-8 4-14 8-18z"/></svg><div><b>Time for a breather?</b><span>That's 3 losses in a row.</span></div></div></div>
@@ -270,7 +357,7 @@ html:not(.anim) .story div:not(:first-child),html:not(.anim) .skins div:not(:fir
   </div>
 </div></section>
 
-<section class="pet" id="pet" data-live><div class="wrap">
+<section class="pet" id="pet" data-live><div class="tiles" aria-hidden="true"></div><div class="wrap">
   <div class="row">
     <div><h2>Hatch a turtle of your own</h2><p>Name it, feed it once a day and watch it grow as you play. Wins, puzzles and quests earn shells for new colors, hats, trails and homes. It's all free, with no real money anywhere. Try a color:</p>
       <div class="lv" id="paints" role="group" aria-label="Turtle colors"></div></div>
@@ -314,7 +401,7 @@ html:not(.anim) .story div:not(:first-child),html:not(.anim) .skins div:not(:fir
     <div data-live class="card"><h3>Ready before you play</h3><p>The top bar warns you about shaky internet or a low battery. It never covers the board and is gone once you play.</p><div class="demo" aria-hidden="true"><b style="display:inline-block;padding:5px 12px;border-radius:12px;background:#4a3820;color:#ffe0a8;font-size:.82rem">Battery at 12%, plug in before you play</b></div></div>
     <div data-live class="card"><h3>Steadier clicks</h3><p>A small wobble while clicking won't turn into a drag. Pick how much movement counts, or switch it off.</p><div class="demo mini sq" aria-hidden="true"><span class="pn">&#9823;&#xFE0E;</span><svg class="cur" viewBox="0 0 20 24"><path d="M2 1v18l5-4 3 7 3-1-3-7h7z" fill="#fff" stroke="#222" stroke-width="1.5"/></svg></div></div>
     <div data-live class="card"><h3>A tap when it matters</h3><p>Feel the trackpad when you're in check, or when your clock drops to 20 and 10 seconds.</p><div class="demo mini clock" id="clock" aria-hidden="true">0:20</div></div>
-    <div data-live class="card"><h3>Your music, right there</h3><p>See whatever is playing on your Mac: Spotify, Apple Music, videos in your browser and more. Pause or skip without leaving the board.</p><div class="demo" aria-hidden="true"><div class="player"><span class="cover"></span><span class="bars"><u></u><u></u><u></u><u></u></span><b>Bohemian Rhapsody</b><span class="by">&middot; Queen</span><span class="tm">00:14<span class="of"> / 05:55</span></span><svg viewBox="0 0 44 11"><path d="M6 0v11L0 5.500zM12 0v11L6 5.500zM19 0h2.500v11H19zM23.500 0H26v11h-2.500zM32 0v11l6-5.500zM38 0v11l6-5.500z"/></svg></div></div></div>
+    <div data-live class="card wide"><h3>Your music, right there</h3><p>See whatever is playing on your Mac: Spotify, Apple Music, videos in your browser and more. Pause or skip without leaving the board.</p><div class="demo" aria-hidden="true"><div class="player"><span class="cover"></span><span class="bars"><u></u><u></u><u></u><u></u></span><b>Bohemian Rhapsody</b><span class="by">&middot; Queen</span><span class="tm">00:14<span class="of"> / 05:55</span></span><svg viewBox="0 0 44 11"><path d="M6 0v11L0 5.500zM12 0v11L6 5.500zM19 0h2.500v11H19zM23.500 0H26v11h-2.500zM32 0v11l6-5.500zM38 0v11l6-5.500z"/></svg></div></div></div>
     <div data-live class="card"><h3>Your rating on Discord</h3><p>Your status can show your username, Elo, the game you're in and your own turtle.</p><div class="demo status" aria-hidden="true"><img src="icon.png" alt=""><div><b>Chess.mac</b><span>In a game &middot; Rapid &middot; 10 min<br>player &middot; Elo 1200 &middot; White</span></div></div></div>
     <div data-live class="card"><h3>Spot other Chess.mac players</h3><p>See a badge on the profiles of people who use the app. You get one too when you sign in, and your Chess.com profile stays as it is.</p><div class="demo" aria-hidden="true"><b class="uses">Uses Chess.mac</b></div></div>
     <div data-live class="card"><h3>Win, and the turtles swim</h3><p>Pick Turtles in Chess.com's Win Celebration menu, and they swim across your screen when you win.</p><div class="demo swim" aria-hidden="true"><svg viewBox="-60 -34 130 72" width="74" style="flex:none"><path fill="#86b355" d="M28-2c6 14 0 26-14 34C10 22 12 10 18 0z"/><path fill="#a8cf73" d="M-40 2l-17 7 19 2zM30 12c8 2 14 0 18-7l-2-14-18 5z"/><ellipse cx="53" cy="-3" rx="13" ry="10.500" fill="#a8cf73"/><rect x="-43" y="2" width="82" height="14" rx="7" fill="#f0e2b0"/><path fill="#81b64c" d="M-47 8C-44-18-22-32 0-32S40-18 43 8z"/><path fill="#5d9948" d="M-49 5h94v6h-94zM10-13L4-3H-8l-6-10 6-10H4zM-15-7l-5 8h-10l-5-8 5-8h10zM31-7l-5 8H16l-5-8 5-8h10z"/><circle cx="57" cy="-5" r="3" fill="#20301a"/><path fill="#a8cf73" d="M24 9C22 28 10 40-6 38-2 26 4 16 10 8zM-26 9c-1 12-8 19-18 18 1-8 4-14 8-18z"/></svg><svg viewBox="-60 -34 130 72" width="50" style="flex:none;margin-top:14px"><path fill="#86b355" d="M28-2c6 14 0 26-14 34C10 22 12 10 18 0z"/><path fill="#a8cf73" d="M-40 2l-17 7 19 2zM30 12c8 2 14 0 18-7l-2-14-18 5z"/><ellipse cx="53" cy="-3" rx="13" ry="10.500" fill="#a8cf73"/><rect x="-43" y="2" width="82" height="14" rx="7" fill="#f0e2b0"/><path fill="#a9743f" d="M-47 8C-44-18-22-32 0-32S40-18 43 8z"/><path fill="#7c5129" d="M-49 5h94v6h-94zM10-13L4-3H-8l-6-10 6-10H4zM-15-7l-5 8h-10l-5-8 5-8h10zM31-7l-5 8H16l-5-8 5-8h10z"/><circle cx="57" cy="-5" r="3" fill="#20301a"/><path fill="#a8cf73" d="M24 9C22 28 10 40-6 38-2 26 4 16 10 8zM-26 9c-1 12-8 19-18 18 1-8 4-14 8-18z"/></svg><svg viewBox="-60 -34 130 72" width="62" style="flex:none"><path fill="#86b355" d="M28-2c6 14 0 26-14 34C10 22 12 10 18 0z"/><path fill="#a8cf73" d="M-40 2l-17 7 19 2zM30 12c8 2 14 0 18-7l-2-14-18 5z"/><ellipse cx="53" cy="-3" rx="13" ry="10.500" fill="#a8cf73"/><rect x="-43" y="2" width="82" height="14" rx="7" fill="#f0e2b0"/><path fill="#3f9c84" d="M-47 8C-44-18-22-32 0-32S40-18 43 8z"/><path fill="#2b7362" d="M-49 5h94v6h-94zM10-13L4-3H-8l-6-10 6-10H4zM-15-7l-5 8h-10l-5-8 5-8h10zM31-7l-5 8H16l-5-8 5-8h10z"/><circle cx="57" cy="-5" r="3" fill="#20301a"/><path fill="#a8cf73" d="M24 9C22 28 10 40-6 38-2 26 4 16 10 8zM-26 9c-1 12-8 19-18 18 1-8 4-14 8-18z"/></svg></div></div>
@@ -322,7 +409,7 @@ html:not(.anim) .story div:not(:first-child),html:not(.anim) .skins div:not(:fir
     <div data-live class="card"><h3>Favorites and nicknames</h3><p>Star players to find them fast, and give them nicknames that only you can see.</p><div class="demo" aria-hidden="true"><b>Hikaru <span style="color:var(--dim)">(The Speedy One)</span></b><div style="margin-top:8px"><b class="uses" style="background:#3d413a;color:#fff"><span style="color:#f7c631">&#9733;&#xFE0E;</span> Favorite</b></div></div></div>
     <div data-live class="card"><h3>Smooth from page to page</h3><p>Pages blend into each other, and a two-finger swipe takes you back or forward. Swiping is off during a game, so you can't leave by accident.</p><div class="demo" style="overflow:hidden" aria-hidden="true"><div class="pages"><u></u><u></u></div></div></div>
     <div data-live class="card"><h3>Updates itself</h3><p>Chess.mac looks for a new version when you open it and asks before installing it. After an update, a few cards show you the big new things.</p><div class="demo" aria-hidden="true"><b style="font-size:.92rem">Updating Chess.mac</b><div class="load"><u></u></div></div></div>
-    <div data-live class="card"><h3>Pick your own icon</h3><p>Choose from 9 colors and 5 pictures for the app's icon in your Dock. Yes, one of them is a turtle, and it looks just like yours.</p><div class="demo icons" aria-hidden="true"><img src="icons/purple-turtle.png" alt="" width="58" height="58" loading="lazy"><img src="icons/green-knight.png" alt="" width="58" height="58" loading="lazy"><img src="icons/gold-queen.png" alt="" width="58" height="58" loading="lazy"><img src="icons/black-brilliant.png" alt="" width="58" height="58" loading="lazy"><img src="icons/pink-king.png" alt="" width="58" height="58" loading="lazy"></div></div>
+    <div data-live class="card wide"><h3>Pick your own icon</h3><p>Choose from 9 colors and 5 pictures for the app's icon in your Dock. Yes, one of them is a turtle, and it looks just like yours.</p><div class="demo icons" aria-hidden="true"><img src="icons/purple-turtle.png" alt="" width="58" height="58" loading="lazy"><img src="icons/green-knight.png" alt="" width="58" height="58" loading="lazy"><img src="icons/gold-queen.png" alt="" width="58" height="58" loading="lazy"><img src="icons/black-brilliant.png" alt="" width="58" height="58" loading="lazy"><img src="icons/pink-king.png" alt="" width="58" height="58" loading="lazy"></div></div>
     <div data-live class="card"><h3>Fewer freezes mid-game</h3><p>Ads refreshing during a game can make the board hitch, so ad services are blocked while you play. Prefer to leave ads on? Turn this off in the Options menu.</p></div>
   </div>
 </div></section>
@@ -342,6 +429,58 @@ html:not(.anim) .story div:not(:first-child),html:not(.anim) .skins div:not(:fir
 
 <script>
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// Little pieces, squares and bubbles. One canvas, and it only works while something is flying
+const burst = (() => {
+  if (still) return () => {};
+  const cv = document.createElement('canvas'), g = cv.getContext('2d'), bits = []; cv.id = 'fx'; cv.setAttribute('aria-hidden', 'true'); document.body.append(cv);
+  let on = false, last = 0;
+  const frame = now => {
+    const dt = Math.max(0, Math.min(now - last, 40)) / 1000; last = now; g.clearRect(0, 0, cv.width, cv.height);
+    for (let i = bits.length - 1; i >= 0; i--) {
+      const b = bits[i]; b.age += dt; if (b.age > b.life) { bits.splice(i, 1); continue; }
+      const drag = Math.pow(.16, dt); b.x += b.vx * dt; b.y += b.vy * dt; b.vx *= drag; b.vy = b.vy * drag + (b.kind === 1 ? -260 : 620) * dt; b.a += b.va * dt;
+      const k = b.age / b.life; g.globalAlpha = Math.min(1, (1 - k) * 2.2); g.save(); g.translate(b.x, b.y); g.rotate(b.a); g.fillStyle = g.strokeStyle = b.c;
+      if (b.kind === 0) { g.scale(1, Math.cos(b.a * 2.3)); g.fillRect(-b.z / 2, -b.z / 2, b.z, b.z); }
+      else if (b.kind === 1) { g.lineWidth = 2; g.beginPath(); g.arc(0, 0, b.z * .6 * Math.min(1, k * 8), 0, 7); g.stroke(); }
+      else { g.font = `${b.z * 2.2}px "Apple Symbols","Segoe UI Symbol",sans-serif`; g.textAlign = 'center'; g.fillText('♟♞♝♜♛♚'[b.p] + '\uFE0E', 0, b.z * .7); }
+      g.restore();
+    }
+    on = bits.length > 0; if (on) requestAnimationFrame(frame);
+  };
+  return (x, y, colors, n = 24, force = 1, kinds = [0, 0, 1, 2]) => {
+    if (!on) { cv.width = innerWidth; cv.height = innerHeight; }
+    for (let i = 0; i < n && bits.length < 220; i++) { const a = Math.random() * 6.283, v = (240 + Math.random() * 760) * force; bits.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 200 * force, a: a, va: (Math.random() - .5) * 11, z: (6 + Math.random() * 13) * Math.sqrt(force), c: colors[i % colors.length], kind: kinds[i % kinds.length], p: i % 6, age: 0, life: .8 + Math.random() * .9 }); }
+    if (!on) { on = true; last = performance.now(); requestAnimationFrame(frame); }
+  };
+})();
+
+// The headline floats up letter by letter
+if (!still) { const h = document.getElementById('top'), t = h.textContent; let n = 0; h.setAttribute('aria-label', t);
+  h.innerHTML = t.split(' ').map(w => `<span class="wo" aria-hidden="true">${[...w].map(c => `<i style="--i:${n++}">${c}</i>`).join('')}</span>`).join(' '); }
+
+// Between sections the board breaks up into squares as you scroll
+if (!still) { const strips = [...document.querySelectorAll('.tiles')].map(box => { const cols = innerWidth < 700 ? 8 : 16, list = [];
+    box.style.setProperty('--n', cols);
+    for (let i = 0; i < cols * 4; i++) { const u = document.createElement('u'), row = Math.floor(i / cols), col = i % cols; list.push([u, (3 - row) * .13 + ((row + col) % 2) * .2 + (i * 7919 % 97) / 97 * .16]); box.append(u); }
+    return { box, list, k: -1 }; });
+  window.melt = () => strips.forEach(o => { const q = o.box.getBoundingClientRect(); if (q.top > innerHeight * 1.1 || q.bottom < -50) return;
+    const k = Math.min(1, Math.max(0, (innerHeight - q.top) / (innerHeight * .85))); if (k === o.k) return; o.k = k;
+    o.list.forEach(([u, d]) => { const v = Math.min(1, Math.max(0, (k - d * .8) / .36)), w = 1 - v * v * (3 - 2 * v); u.style.transform = `scale(${w * 1.03}) rotate(${(1 - w) * 90}deg)`; }); });
+}
+
+// The turtle in the tank swims to your pointer, and a click makes bubbles
+if (!still) { const tank = document.querySelector('.tank'), me = tank.querySelector('.me'), svg = me.querySelector('svg'); let x = 0, y = 0, tx = 0, ty = 0, dir = 1, turn = 1, on = false;
+  const swim = () => { const dx = tx - x; x += dx * .045; y += (ty - y) * .045; if (Math.abs(dx) > 14) dir = dx < 0 ? -1 : 1; turn += (dir - turn) * .14;
+    me.style.translate = `${x}px ${y}px`; svg.style.transform = `scaleX(${turn}) rotate(${Math.max(-16, Math.min(16, (ty - y) * .09))}deg)`;
+    on = Math.abs(dx) + Math.abs(ty - y) > .3 || Math.abs(dir - turn) > .01; if (on) requestAnimationFrame(swim); };
+  const to = (a, b) => { tx = a; ty = b; if (!on) { on = true; requestAnimationFrame(swim); } };
+  tank.addEventListener('pointermove', e => { const q = tank.getBoundingClientRect(); to((e.clientX - q.left - q.width / 2) * .72, (e.clientY - q.top - q.height / 2) * .55); }, { passive: true });
+  tank.addEventListener('pointerleave', () => { dir = 1; to(0, 0); });
+  tank.addEventListener('click', e => burst(e.clientX, e.clientY, ['#ffffff', '#bff1ff', '#8fdcf0'], 22, .5, [1])); }
+
+// Download buttons celebrate
+document.querySelectorAll('.btn[download]').forEach(b => b.addEventListener('click', () => { const q = b.getBoundingClientRect(); burst(q.left + q.width / 2, q.top + q.height / 2, ['#b7f08a', '#7fb557', '#fbfbf5', '#f0d55a', '#4fd0c0'], 80, 1.5); }));
+
 // Morphy vs. the Duke of Brunswick and Count Isouard, 1858
 const game = 'e2e4 e4,e7e5 e5,g1f3 Nf3,d7d6 d6,d2d4 d4,c8g4 Bg4,d4e5 dxe5,g4f3 Bxf3,d1f3 Qxf3,d6e5 dxe5,f1c4 Bc4,g8f6 Nf6,f3b3 Qb3,d8e7 Qe7,b1c3 Nc3,c7c6 c6,c1g5 Bg5,b7b5 b5,c3b5 Nxb5,c6b5 cxb5,c4b5 Bxb5+,b8d7 Nbd7,e1c1 O-O-O,a8d8 Rd8,d1d7 Rxd7,d8d7 Rxd7,h1d1 Rd1,e7e6 Qe6,b5d7 Bxd7+,f6d7 Nxd7,b3b8 Qb8+,d7b8 Nxb8,d1d8 Rd8#'.split(',').map(s => s.split(' '));
 if (!still && 'IntersectionObserver' in window) document.documentElement.classList.add('anim');
@@ -360,7 +499,9 @@ function reset() {
 }
 function shift(a, b) {
   const old = at[b]; if (old) { old.style.opacity = 0; setTimeout(() => old.remove(), 250); }
+  if (old && !still && scrollY < innerHeight) { const q = old.getBoundingClientRect(); setTimeout(() => burst(q.left + q.width / 2, q.top + q.height / 2, ['#f0d55a', '#fbfbf5', '#7fb557'], 12, .55), 200); }
   at[b] = at[a]; delete at[a]; place(at[b], b);
+  if (!still) { at[b].style.zIndex = 2; at[b].animate({ scale: [1, 1.3, 1], filter: ['none', 'drop-shadow(0 12px 6px #0006)', 'none'] }, { duration: 420, easing: 'ease-in-out' }).onfinish = ev => { ev.target.effect.target.style.zIndex = ''; }; }
 }
 function step() {
   if (ply >= game.length) { reset(); return; }
@@ -370,7 +511,7 @@ function step() {
   if (ply % 2 === 0) { const li = document.createElement('li'); li.innerHTML = `<i>${ply / 2 + 1}.</i><span></span><span></span>`; list.append(li); }
   list.lastChild.children[1 + ply % 2].textContent = san;
   ply++;
-  if (ply === game.length && !still) celebrate();
+  if (ply === game.length && !still) { const k = at.e8; k.animate({ rotate: ['0deg', '-14deg', '96deg', '82deg', '90deg'], translate: ['0 0', '0 0', '0 14%', '0 14%', '0 14%'] }, { duration: 1100, delay: 350, easing: 'ease-in', fill: 'forwards' }); setTimeout(celebrate, 900); }
   status.textContent = ply === game.length ? 'Checkmate' : ply % 2 ? 'Black to move' : 'White to move';
 }
 // Checkmate: what the app does when you win
@@ -389,11 +530,128 @@ reset();
 if (still) { while (ply < game.length) step(); }
 else (function loop() { setTimeout(() => { if (!document.hidden) step(); loop(); }, ply >= game.length ? 6800 : 1100); })();
 
+// The sea: a chessboard on the ocean floor, drawn live. It sleeps whenever sections cover it
+(() => {
+  const cv = document.getElementById('deep'), gl = cv.getContext('webgl2', { antialias: false, alpha: false, powerPreference: 'high-performance' });
+  if (!gl) { cv.remove(); return; }
+  const fs = `#version 300 es
+precision highp float; uniform vec2 r,m; uniform float t,s,uI,uG; uniform vec3 uC; out vec4 o;
+float h(vec2 p){p=fract(p*vec2(.1731,.3717));p+=dot(p,p+17.31);return fract(p.x*p.y*43.7);}
+float piece(vec3 q,float k){
+  float a=length(q.xz),H=k<.45?.5:k<.63?.62:k<.81?.74:.86;
+  float R=.10+.15*pow(clamp(1.-q.y/H,0.,1.),2.2);
+  float d=max(a-R,abs(q.y-H*.5)-H*.5)*.75;
+  d=min(d,length(vec2(max(a-.27,0.),max(abs(q.y-.05)-.02,0.)))-.045);
+  d=min(d,length(vec2(max(a-.19,0.),abs(q.y-.17)))-.03);
+  d=min(d,length(vec2(max(a-.13,0.),abs(q.y-H)))-.03);
+  if(k<.45)d=min(d,length(q-vec3(0,H+.14,0))-.165);
+  else if(k<.63){vec2 e=vec2(a-.17,abs(q.y-H-.13)-.1);float c=length(max(e,0.))+min(max(e.x,e.y),0.)-.02;
+    float g=min(abs(q.x),abs(q.z))-.045;c=max(c,-max(g,H+.15-q.y));c=max(c,-max(a-.1,H+.12-q.y));d=min(d,c*.8);}
+  else if(k<.81){vec3 e=(q-vec3(0,H+.17,0))/vec3(.14,.2,.14);d=min(d,(length(e)-1.)*.13);d=min(d,length(q-vec3(0,H+.4,0))-.045);}
+  else{float y=q.y-H-.13;d=min(d,max(a-(.13+y*.45),abs(y)-.12)*.85);
+    if(k<.9)d=min(d,length(q-vec3(0,H+.3,0))-.065);
+    else{vec3 c=abs(q-vec3(0,H+.37,0));d=min(d,min(max(c.x-.03,max(c.y-.13,c.z-.03)),max(c.x-.1,max(abs(c.y-.02)-.03,c.z-.03))));}}
+  return d;}
+float ring(vec2 p){float d=length(p-uC.xy)-uC.z*4.2;return exp(-d*d*5.)*exp(-uC.z*1.1);}
+float map(vec3 p,out float id){
+  vec2 c=floor(p.xz/2.),q=p.xz-c*2.-1.;float n=h(c+31.),e=1.-max(abs(q.x),abs(q.y))+.62;id=h(c+77.);
+  if(n>.52||abs(c.x+.5)<1.)return e;
+  return min(e,piece(vec3(q.x,p.y-ring(c*2.+1.)*.45,q.y),fract(n*17.3)));}
+float caus(vec2 p){p*=2.1;vec2 i=p;for(int n=0;n<3;n++){float k=t*.55*(1.-.3*float(n));i=p+vec2(cos(k-i.x)+sin(k+i.y),sin(k-i.y)+cos(k+i.x));}
+  float v=sin(i.x*1.3+t*.4)*sin(i.y*1.3-t*.3);return pow(1.-abs(v),5.);}
+void main(){
+  vec2 u=(gl_FragCoord.xy-.5*r)/r.y;
+  vec3 ro=vec3(m.x*.35,1.5-s*.5+uI*5.5,uG),rd=normalize(vec3(u.x+m.x*.05,u.y-.03+m.y*.03,1.05));
+  float pa=uI*.95,ca=cos(pa),sa=sin(pa);rd.yz=vec2(rd.y*ca-rd.z*sa,rd.z*ca+rd.y*sa);float ro2=uI*.5;rd.xz=vec2(rd.x*cos(ro2)-rd.z*sin(ro2),rd.z*cos(ro2)+rd.x*sin(ro2));
+  float ray=0.,an=(u.x-.12)/(1.35-u.y);
+  ray=pow(.5+.5*sin(an*19.+t*.23),3.)*.55+pow(.5+.5*sin(an*37.-t*.31),4.)*.45;
+  vec3 fog=mix(vec3(.045,.13,.115),vec3(.12,.40,.36),smoothstep(-.35,.75,u.y+.12*(1.-abs(u.x))));
+  vec3 col=fog;float d=max(.6,rd.y<0.?(ro.y-1.75)/-rd.y:.6),id=0.,hit=0.,far=17.;
+  float fl=rd.y<0.?-ro.y/rd.y:1e3;
+  if(rd.y<.0||ro.y<1.45){
+    for(int i=0;i<60;i++){vec3 p=ro+rd*d;if(p.y>1.45&&rd.y>0.)break;float e=map(p,id);if(e<.0025*d){hit=1.;break;}d+=e*.92;if(d>min(far,fl))break;}}
+  if(hit>.5){
+    vec3 p=ro+rd*d;float z;vec2 e=vec2(.004,0);float b=map(p,z);
+    vec3 n=normalize(vec3(map(p+e.xyy,z)-b,map(p+e.yxy,z)-b,map(p+e.yyx,z)-b));
+    vec3 c=id<.5?vec3(.90,.92,.82):vec3(.10,.15,.12);
+    float l=.32+.68*max(dot(n,normalize(vec3(.35,.85,-.45))),0.),f=pow(1.-max(dot(n,-rd),0.),3.);
+    col=c*l+caus(p.xz+p.y*.6)*.32*max(n.y+.35,0.)*vec3(.7,1.,.75)+f*vec3(.28,.62,.48)+pow(max(dot(reflect(rd,n),normalize(vec3(.2,.9,-.3))),0.),26.)*.55;
+    col*=.55+.45*smoothstep(0.,.35,p.y);col=mix(fog,col,exp(-d*d*.0125));
+  }else if(fl<30.){
+    vec3 p=ro+rd*fl;float rg=ring(p.xz);p.xz-=normalize(p.xz-uC.xy+1e-4)*rg*.22;vec2 w=max(abs(dFdx(p.xz)),abs(dFdy(p.xz)))+.004;w=min(w,vec2(4.));
+    vec2 i=2.*(abs(fract((p.xz-.5*w)*.5)-.5)-abs(fract((p.xz+.5*w)*.5)-.5))/w;
+    float k=clamp(.5-.5*i.x*i.y,0.,1.);float z;
+    vec3 c=mix(vec3(.25,.42,.22),vec3(.74,.80,.66),k);
+    float sh=smoothstep(-.05,.55,map(vec3(p.x+.12,.12,p.z-.1),z));
+    c*=.35+.45*sh;c+=caus(p.xz)*.34*vec3(.65,1.,.7)*(.4+.6*sh);
+    vec2 q=p.xz-ro.xz-vec2(m.x*5.,4.5+m.y*2.5);c*=.8+.75*exp(-dot(q,q)*.13);
+    c+=rg*vec3(.35,.9,.55);col=mix(fog,c,exp(-fl*fl*.0125));
+  }
+  col+=ray*vec3(.10,.24,.18)*smoothstep(-.35,.6,u.y);
+  col*=1.-.32*dot(u*.8,u*.8);
+  col=mix(col,vec3(.62,.95,.85),uI*uI*.55);
+  col+=(fract(sin(dot(gl_FragCoord.xy,vec2(12.9,78.2)))*43758.5)-.5)/255.;
+  o=vec4(col,1);}`;
+  const p = gl.createProgram();
+  for (const [k, src] of [[gl.VERTEX_SHADER, '#version 300 es\nvoid main(){vec2 p=vec2(gl_VertexID==1?3:-1,gl_VertexID==2?3:-1);gl_Position=vec4(p,0,1);}'], [gl.FRAGMENT_SHADER, fs]]) { const x = gl.createShader(k); gl.shaderSource(x, src); gl.compileShader(x); gl.attachShader(p, x); }
+  gl.linkProgram(p);
+  if (!gl.getProgramParameter(p, gl.LINK_STATUS)) { console.warn(gl.getProgramInfoLog(p), gl.getAttachedShaders(p).map(x => gl.getShaderInfoLog(x)).join('')); cv.remove(); return; }
+  gl.useProgram(p);
+  const [r, m, t, s, uI, uG, uC] = ['r', 'm', 't', 's', 'uI', 'uG', 'uC'].map(n => gl.getUniformLocation(p, n));
+  let scale = 1, mx = 0, my = 0, tx = 0, ty = 0, last = 0, slow = 0, seen = 0, clock = 6, run = false, trip = 2, speed = 0, was = scrollY, begun = 0, hit = [0, 0, 9];
+  const intro = !still && scrollY < 80;
+  // At most about 1.3 million pixels, and fewer if this computer can't keep up
+  const size = () => { const w = innerWidth, h = innerHeight, k = Math.min(devicePixelRatio, 1.5, Math.sqrt(1.3e6 / (w * h))) * scale; cv.width = w * k; cv.height = h * k; gl.viewport(0, 0, cv.width, cv.height); };
+  const draw = () => { gl.uniform2f(r, cv.width, cv.height); gl.uniform2f(m, mx, my); gl.uniform1f(t, clock); gl.uniform1f(uG, trip); gl.uniform3f(uC, ...hit); gl.uniform1f(uI, intro ? Math.pow(1 - Math.min(1, begun / 2600), 3) : 0); gl.uniform1f(s, Math.min(scrollY / innerHeight, 1)); gl.drawArrays(gl.TRIANGLES, 0, 3); };
+  const frame = now => {
+    if (!run) return;
+    const dt = Math.max(0, Math.min(now - last, 100)); last = now; clock += dt / 1000; begun += Math.min(dt, 34); hit[2] += dt / 1000;
+    speed += (Math.max(-9, Math.min(9, (scrollY - was) * .16)) - speed) * .09; was = scrollY; trip += dt / 1000 * (.32 + speed); mx += (tx - mx) * .05; my += (ty - my) * .05;
+    if (++seen > 20) { slow = slow * .95 + dt * .05; if (slow > 21 && scale > .4) { scale *= .75; slow = 8; seen = 0; size(); } }
+    draw(); requestAnimationFrame(frame);
+  };
+  size(); draw(); addEventListener('resize', () => { size(); draw(); });
+  if (still) { addEventListener('scroll', draw, { passive: true }); return; }
+  addEventListener('pointermove', e => { tx = e.clientX / innerWidth * 2 - 1; ty = 1 - e.clientY / innerHeight * 2; }, { passive: true });
+  // A tap on the sea sends a ring across the board, and the pieces hop as it passes
+  window.pulse = (px, py) => { const h = innerHeight, x = (px - innerWidth / 2) / h, y = (h / 2 - py) / h, dy = y - .03 + my * .03, ey = 1.5 - Math.min(scrollY / h, 1) * .5, k = dy < -.09 ? ey / -dy : 9; hit = [mx * .35 + (x + mx * .05) * k, trip + 1.05 * k, 0]; };
+  addEventListener('click', e => { if (run && !e.target.closest('a,button,.card,.win,.get,section:not(#download)')) pulse(e.clientX, e.clientY); });
+  const open = new Set(), look = new IntersectionObserver(es => { es.forEach(e => open[e.isIntersecting ? 'add' : 'delete'](e.target)); const on = open.size > 0; if (on && !run) { run = true; seen = 0; last = performance.now(); requestAnimationFrame(frame); } run = on; });
+  document.querySelectorAll('.hero, .water, #download').forEach(e => look.observe(e));
+})();
+
+// Turtles swimming past the opening. They stay behind the window, so the board is always clear
+if (!still) {
+  const model = document.querySelector('.tank .me svg');
+  [['far', [['18%', 90, 34, -6, '#4fa869', '#2e7a49', '#b9e39a', '#7db566'], ['9%', 58, 46, -31, '#5a9fd0', '#2f6fa5', '#b4dcf0', '#7fb0cc']]],
+   ['near', [['56%', 190, 27, -9, '#8f5cf0', '#5c26bd', '#d9c2ff', '#ac8fdc'], ['72%', 140, 33, -25, '#ffc628', '#b87a00', '#ffe58f', '#d9ae45']]]].forEach(([k, list]) => {
+    const box = document.createElement('div'); box.className = 'fish ' + k; box.setAttribute('aria-hidden', 'true');
+    list.forEach(([y, z, t, w, a, b, c, d]) => { const e = document.createElement('div'); e.style.cssText = `--y:${y};--z:${z}px;--t:${t}s;--w:${w}s;--s:${a};--p:${b};--k:${c};--d:${d}`; e.append(model.cloneNode(true)); box.append(e); });
+    document.querySelector('.hero').append(box);
+  });
+}
+
+// Scrolling: a turtle races along the top, the window stands up, and the streak turtle grows
+const dive = document.getElementById('dive');
+{ const bar = document.querySelector('nav'), trail = document.querySelector('.trail'), racer = document.querySelector('.racer'); let asked = false, prev = scrollY;
+  racer.append(document.querySelector('.water svg').cloneNode(true));
+  const move = () => { asked = false; const all = document.documentElement.scrollHeight - innerHeight, k = Math.min(1, Math.max(0, scrollY / all));
+    bar.classList.toggle('on', scrollY > 60); trail.style.transform = `scaleX(${k})`; racer.style.transform = `translateX(${k * (innerWidth - 36)}px)`; if (Math.abs(scrollY - prev) > 2) racer.firstChild.style.transform = `scaleX(${scrollY < prev ? -1 : 1})`; prev = scrollY;
+    if (window.stand) stand(); if (window.grow) grow(); if (window.melt) melt(); };
+  addEventListener('scroll', () => { if (!asked) { asked = true; requestAnimationFrame(move); } }, { passive: true }); addEventListener('load', move); requestAnimationFrame(move); }
+
+// Cards lean toward the pointer
+if (!still && matchMedia('(hover: hover)').matches) document.addEventListener('pointermove', e => {
+  const c = e.target.closest && e.target.closest('.card'); if (!c) return;
+  const b = c.getBoundingClientRect(), x = (e.clientX - b.left) / b.width, y = (e.clientY - b.top) / b.height;
+  c.style.setProperty('--mx', x * 100 + '%'); c.style.setProperty('--my', y * 100 + '%'); c.style.setProperty('--ry', (x - .5) * 7 + 'deg'); c.style.setProperty('--rx', (.5 - y) * 7 + 'deg');
+}, { passive: true });
+
 // Things arrive as you scroll to them, each a little differently, and only move while on screen
 if (document.documentElement.classList.contains('anim')) {
-  const kinds = ['b', 'c', 'a', 'e', 'g'];
-  document.querySelectorAll('section h2, .row>div>p, .lane, .pond, .days, .lv, .card, .steps li, .get p, .get .btn').forEach(e => {
-    const n = [...e.parentNode.children].indexOf(e), k = e.matches('.card') ? (e.closest('.three') ? 'aea'[n] : kinds[n % 5]) : e.matches('.steps li, .lane') ? 'c' : e.matches('.pond') ? 'e' : 'a';
+  const kinds = ['b', 'a', 'c', 'e', 'g'];
+  document.querySelectorAll('.row>div>p, .lanes .lane, .pond, .days, .lv, .card, .steps li, .get p, .get .btn').forEach(e => {
+    const n = [...e.parentNode.children].indexOf(e), k = e.matches('.card') ? (e.closest('.three') ? 'bac'[n] : kinds[n % 5]) : e.matches('.steps li, .lane') ? 'c' : e.matches('.pond') ? 'e' : 'a';
     e.classList.add('rv', k); e.style.setProperty('--d', (e.closest('.three, .steps') ? n * .12 : 0) + 's');
   });
   const once = new IntersectionObserver(es => es.forEach(({ target: e, isIntersecting }) => {
@@ -402,6 +660,9 @@ if (document.documentElement.classList.contains('anim')) {
     setTimeout(() => e.classList.remove('rv', 'in', ...kinds), 1500);   // hands hovering back to the card
   }), { threshold: .12 });
   document.querySelectorAll('.rv').forEach(e => once.observe(e));
+  // Headings rise word by word
+  const words = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { words.unobserve(e.target); e.target.classList.add('go'); } }), { threshold: .4 });
+  document.querySelectorAll('section h2').forEach(h => { h.innerHTML = h.textContent.split(' ').map((w, i) => `<span class="wd"><i style="--i:${i}">${w}</i></span>`).join(' '); words.observe(h); });
   const live = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('live', e.isIntersecting)));
   document.querySelectorAll('[data-live]').forEach(e => live.observe(e));
 }
@@ -409,11 +670,13 @@ function count(card) {
   card.querySelectorAll('[data-n]').forEach(b => { let i = 0; const to = +b.dataset.n; b.textContent = 0; const t = setInterval(() => { b.textContent = ++i; if (i >= to) clearInterval(t); }, 170); });
 }
 
-// The window leans toward the pointer
-if (!still && matchMedia('(hover: hover)').matches) {
-  const win = document.querySelector('.win'); let x = 0, y = 0, tx = 0, ty = 0, on = false;
-  const lean = () => { x += (tx - x) * .1; y += (ty - y) * .1; win.style.transform = `rotateY(${x}deg) rotateX(${y}deg)`; on = Math.abs(tx - x) + Math.abs(ty - y) > .01; if (on) requestAnimationFrame(lean); };
-  document.querySelector('.hero').addEventListener('pointermove', e => { tx = (e.clientX / innerWidth - .5) * 9; ty = (.5 - e.clientY / innerHeight) * 7; if (!on) { on = true; requestAnimationFrame(lean); } });
+// The window lies back in the water, stands up as you scroll, and leans toward the pointer
+if (!still) {
+  const win = document.querySelector('.win'); let x = 0, y = 0, z = 1, tx = 0, ty = 0, tz = 1, on = false;
+  const lean = () => { x += (tx - x) * .1; y += (ty - y) * .1; z += (tz - z) * .16; win.style.transform = `rotateY(${x}deg) rotateX(${y + z * 26}deg) scale(${1 - z * .06})`; on = Math.abs(tx - x) + Math.abs(ty - y) + Math.abs(tz - z) > .005; if (on) requestAnimationFrame(lean); };
+  const go = () => { if (!on) { on = true; requestAnimationFrame(lean); } };
+  window.stand = () => { const k = Math.max(0, 1 - scrollY / (innerHeight * .55)); if (k !== tz) { tz = k; go(); } };
+  if (matchMedia('(hover: hover)').matches) document.querySelector('.hero').addEventListener('pointermove', e => { tx = (e.clientX / innerWidth - .5) * 9; ty = (.5 - e.clientY / innerHeight) * 6; go(); });
 }
 
 // The clock card: 20 and 10 seconds are felt
@@ -422,13 +685,15 @@ if (!still) { const c = document.getElementById('clock'); let n = 23;
 
 // The streak turtle's levels
 const levels = [[1,"Emerald",["#c9ff8a","#4fc451","#12703c","#a9e07a","#6dff7a"]],[7,"Ocean",["#a8f3ff","#1fa2ff","#1440a8","#7fdcf0","#35c3ff"]],[14,"Bubblegum",["#ffe0f2","#ff5fb0","#a61d6d","#ffb6da","#ff7cc4"]],[30,"Galaxy",["#ffc2ff","#a14bff","#3d1391","#cda6ff","#c065ff"]],[60,"Lava",["#ffd36b","#ff4326","#861010","#ffab7a","#ff6a35"]],[100,"Gold",["#fffbd1","#ffc42e","#a05f04","#ffe39a","#ffd95a"]],[200,"Midnight",["#7dffea","#2c3444","#0a0d14","#8b98ad","#38f5d8"]],[365,"Rainbow",["#ffd1f0","#ff4f8b","#7a1fd0","#a9e07a","#ff9bf5"]]];
-{ const sec = document.getElementById('streak'), pond = document.getElementById('pond'), lv = document.getElementById('lv'), days = document.getElementById('days'); let now = 0, picked = still;
+{ const sec = document.getElementById('streak'), pond = document.getElementById('pond'), lv = document.getElementById('lv'), days = document.getElementById('days'); let now = 0, roll;
   const set = (i, party) => { now = i; const [d, name, t] = levels[i]; t.forEach((c, k) => sec.style.setProperty('--t' + k, c));
-    days.textContent = `${d} day${d > 1 ? 's' : ''} · ${name}`; [...lv.children].forEach((b, k) => b.setAttribute('aria-pressed', k === i));
-    if (party && !still) { pond.classList.remove('up'); void pond.offsetWidth; pond.classList.add('up'); } };
+    clearInterval(roll); const from = +(days.querySelector('b') || {}).textContent || d; days.innerHTML = `<b>${d}</b> day${d > 1 ? 's' : ''} · ${name}`;
+    if (party && !still) { const b = days.firstChild; let k = 0; roll = setInterval(() => { k++; b.textContent = Math.round(from + (d - from) * (1 - Math.pow(1 - k / 16, 3))); if (k === 16) clearInterval(roll); }, 28); b.animate({ scale: [1, 1.14, 1] }, { duration: 460, easing: 'ease-out' }); } [...lv.children].forEach((b, k) => b.setAttribute('aria-pressed', k === i));
+    if (party && !still) { pond.classList.remove('up'); void pond.offsetWidth; pond.classList.add('up');
+      const q = pond.getBoundingClientRect(); if (q.bottom > 0 && q.top < innerHeight) burst(q.left + q.width / 2, q.top + q.height / 2, t, 46, 1.25); } };
   levels.forEach(([d, name, t], i) => { const b = document.createElement('button'); b.type = 'button'; b.title = `${d} day${d > 1 ? 's' : ''}`; b.setAttribute('aria-label', `${name}, ${b.title}`);
-    b.style.cssText = `--a:${t[0]};--b:${t[1]};--c:${t[2]}`; b.onclick = () => { picked = true; days.setAttribute('aria-live', 'polite'); set(i, true); }; lv.append(b); });
-  set(0); setInterval(() => { if (!picked && !document.hidden && sec.classList.contains('live')) set((now + 1) % levels.length, true); }, 2600); }
+    b.style.cssText = `--a:${t[0]};--b:${t[1]};--c:${t[2]}`; b.onclick = () => { days.setAttribute('aria-live', 'polite'); if (still) set(i, true); else scrollTo({ top: dive.getBoundingClientRect().top + scrollY + (i + .5) / levels.length * (dive.offsetHeight - innerHeight), behavior: 'smooth' }); }; lv.append(b); });
+  set(0); if (!still) window.grow = () => { const i = Math.min(levels.length - 1, Math.max(0, Math.floor(-dive.getBoundingClientRect().top / (dive.offsetHeight - innerHeight) * levels.length))); if (i !== now) set(i, true); }; }
 
 // The pet turtle's colors
 { const sec = document.getElementById('pet'), box = document.getElementById('paints'); let now = 0, picked = still;
@@ -441,7 +706,7 @@ const k60 = document.getElementById('k60'), kmax = document.getElementById('kmax
 if (!still) {
   let slot = -1;
   requestAnimationFrame(function f(t) {
-    const w = kmax.parentNode.clientWidth - 54, x = (1 - Math.cos(t / 900)) / 2 * w;
+    const w = kmax.parentNode.clientWidth - 92, x = (1 - Math.cos(t / 900)) / 2 * w;
     kmax.style.transform = `translateX(${x}px)`;
     const s = Math.floor(t * 60 / 1000 + .25); if (s !== slot) { slot = s; k60.style.transform = `translateX(${x}px)`; }
     requestAnimationFrame(f);
