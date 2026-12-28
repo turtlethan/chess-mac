@@ -1,16 +1,11 @@
 {
   "notes" : [
-    "Profile banners: 8 animated backgrounds for your profile that others with Chess.mac or Chess.pc see. Play to unlock more",
-    "Challenge card: a picture with your turtle, ratings and a code to scan, plus a link that opens a game against you",
-    "Rating cards on profiles have their own colors, numbers that count up and graphs that draw themselves",
-    "Looking for a random opponent has its own radar animation",
-    "Check effect: the king's square glows red while it's in check. Off until you turn it on",
-    "Music lights: the media player glows in the colors of the album cover",
-    "Fixed: The paper plane only flies when you send a game to someone, not when you look for a random opponent",
-    "Fixed: Your picture frame now shows on your own profile too, not only to others",
-    "Fixed: Album covers in the media player keep their colors while another app is in front"
+    "The home page has animations: boards flip in, buttons pop up and the puzzle bar fills",
+    "Badges, your theme and friends on profiles move when they appear and when you point at them",
+    "Game history slides in: wins pop, losses shake and draws tip like a scale",
+    "Page Animations under Look in the settings turns them off"
   ],
-  "sha256" : "44869be1cdaa773cbbb3861d5a4d6324af994092a93e591bdd0d339b4b8134ed",
-  "size" : 5327602,
-  "version" : "1.45"
+  "sha256" : "51aa84aa8f6e8aad7f735f16dfc5cf779f396bf59b1061d4a96990a5dbd7e71e",
+  "size" : 5333710,
+  "version" : "1.46"
 }
