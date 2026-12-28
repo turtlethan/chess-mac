@@ -1,11 +1,16 @@
 {
   "notes" : [
-    "Profile flair: animated name colors and picture frames that others with Chess.mac or Chess.pc see on your profile. Play to unlock all 14",
-    "Capture effects: taken pieces shatter, splash, bubble, spark or turn into ghosts. Off until you pick one",
-    "Clock styles: wooden, neon, retro digital, tournament and turtle shell",
-    "Eight new themes: Forest, Sunset, Royal, Cherry, Coffee, Arctic, Black and Gold, and Neon City"
+    "Profile banners: 8 animated backgrounds for your profile that others with Chess.mac or Chess.pc see. Play to unlock more",
+    "Challenge card: a picture with your turtle, ratings and a code to scan, plus a link that opens a game against you",
+    "Rating cards on profiles have their own colors, numbers that count up and graphs that draw themselves",
+    "Looking for a random opponent has its own radar animation",
+    "Check effect: the king's square glows red while it's in check. Off until you turn it on",
+    "Music lights: the media player glows in the colors of the album cover",
+    "Fixed: The paper plane only flies when you send a game to someone, not when you look for a random opponent",
+    "Fixed: Your picture frame now shows on your own profile too, not only to others",
+    "Fixed: Album covers in the media player keep their colors while another app is in front"
   ],
-  "sha256" : "6e5afa3bea58227d461e60301db3612330d33da88c9066aa5864d40d4d4f604c",
-  "size" : 5160742,
-  "version" : "1.44"
+  "sha256" : "44869be1cdaa773cbbb3861d5a4d6324af994092a93e591bdd0d339b4b8134ed",
+  "size" : 5327602,
+  "version" : "1.45"
 }
