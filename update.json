@@ -1,11 +1,14 @@
 {
   "notes" : [
-    "The home page has animations: boards flip in, buttons pop up and the puzzle bar fills",
-    "Badges, your theme and friends on profiles move when they appear and when you point at them",
-    "Game history slides in: wins pop, losses shake and draws tip like a scale",
-    "Page Animations under Look in the settings turns them off"
+    "A clock in the top bar. Point at it for the date",
+    "Start Game glows, with a chess board gliding by under the words",
+    "1 min, 3 min, 5 min and the other times have their own color and icon for bullet, blitz, rapid and daily",
+    "Stats, streak days, friends and brilliant move posts on the home page are animated",
+    "Icons in the side menu move when you point at them",
+    "Fixed: Scrolling is smoother on almost every page and takes about half the graphics work. Profiles with their own picture background still scroll the old way",
+    "Fixed: The home page's animations are quicker"
   ],
-  "sha256" : "51aa84aa8f6e8aad7f735f16dfc5cf779f396bf59b1061d4a96990a5dbd7e71e",
-  "size" : 5333710,
-  "version" : "1.46"
+  "sha256" : "1cb43f2d2a7dcf7a1989cc0dbf3f79ba3510264ca0d2f4253bf648fc950e633c",
+  "size" : 5381705,
+  "version" : "1.47"
 }
