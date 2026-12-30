@@ -1,16 +1,9 @@
 {
   "notes" : [
-    "300 new turtles in 20 kinds of eggs, from common to legendary. Every egg has its own way to earn it, and most can be bought with shells. You never get the same turtle twice",
-    "The Collection shows every egg, how close you are to the next one and the chances for each kind",
-    "21 new hats, like a frog, a jester, a samurai and a diamond crown",
-    "8 new trails, like lightning, ghosts and comets, and every trail is now drawn by hand",
-    "A new Season Pass page: 30 levels on a winding path in the season's colors",
-    "After an update with new features, a mini tour shows what's new",
-    "The starting tour shows much more: 27 cards instead of 11. See it with Show Tour in the Chess.mac menu",
-    "Shells have their own symbol",
-    "The Ghost Turtle now needs a win with 0.1 seconds or less on your clock. If you already found it, it stays yours"
+    "See how many people use Chess.apps, at the top of About in the settings",
+    "Your username can be listed by the counter on the website. A card asks you first, and you can change it any time with Show My Name under Discord in the settings"
   ],
-  "sha256" : "ff4ad7a2a0173b60c991fa76de515c381ba2f9c96d0c6b04f5e68f0e1b0d4534",
-  "size" : 6080393,
-  "version" : "1.50"
+  "sha256" : "5807731cfa48ebf249e8fa265873568619c515bcfa9c4ef8db0d6bd34167fca9",
+  "size" : 6109230,
+  "version" : "1.51"
 }
