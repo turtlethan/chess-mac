@@ -1,9 +1,10 @@
 {
-  "notes" : [
-    "See how many people use Chess.apps, at the top of About in the settings",
-    "Your username can be listed by the counter on the website. A card asks you first, and you can change it any time with Show My Name under Discord in the settings"
+  "notes": [
+    "Song changes are animated: the album cover spins like a coin, the old title flies out and the new one lands letter by letter while the cover's colors sweep across the bar. Going back a song plays it the other way",
+    "A friend who changed their username no longer gives you two alerts when they come online",
+    "The number of people in About shows once there are 1,000"
   ],
-  "sha256" : "5807731cfa48ebf249e8fa265873568619c515bcfa9c4ef8db0d6bd34167fca9",
-  "size" : 6109230,
-  "version" : "1.51"
+  "sha256": "d31829540a2756837f13b9ef42faaefed659eecbe14ff8c8191a75ac17acb346",
+  "size": 6190036,
+  "version": "1.52"
 }
