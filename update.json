@@ -1,14 +1,22 @@
 {
   "notes" : [
-    "Ranks: Bronze, Silver, Gold, Platinum, Diamond, Master and Grandmaster for your Rapid, Blitz and Bullet ratings. Open them with Options, Ranks",
-    "Rank progress: after a rated game you see your rank and how far the next one is",
-    "Rank-up animation: your old emblem spins away and the new one lands, the first time you reach a rank each season",
-    "Ranked seasons: a new one every month. Play 5 rated games to earn a profile frame that looks like your best rank",
-    "Clutch stats: your comebacks, low-time wins and giants beaten, counted from now on",
-    "Ranks on profiles: see the rank next to anyone's ratings",
-    "New update window: what's new at a glance, and a turtle that swims along while it downloads"
+    "Competitive settings: a new tab with everything below. It's all off until you turn it on",
+    "FPS counter, ping and connection quality in the top bar",
+    "Full screen during games: fills the screen the moment a game starts. You can also press Shift-Command-F",
+    "Hide your opponent's rating and win rate until the game is over",
+    "Distraction-free mode: no chat, ads or side menu while you play",
+    "Low-latency mode: pieces move instantly and the board gets every step of your mouse",
+    "Animation speed: instant, fast, normal or slow",
+    "A volume for each kind of sound, like captures, checks and your opponent's moves",
+    "Mouse buttons: cancel premoves, flip the board and more with the middle, back and forward buttons",
+    "Escape can cancel all your premoves at once",
+    "Game controllers: play with an Xbox, PlayStation or Switch controller",
+    "Board side: always White or always Black at the bottom",
+    "Fixed: With the board turned around, low time alerts used your opponent's clock instead of yours",
+    "Fixed: The animated streak uses less than half the processor power it used to, and none when it's off the screen",
+    "Fixed: Name colors and ranks on profiles no longer wait for the whole page to load"
   ],
-  "sha256" : "1ece5ce7798eb63868dbe29fa6dd713ec6eb2134795aa9df89a395c9a51d2fc4",
-  "size" : 6546327,
-  "version" : "1.55"
+  "sha256" : "c8dede3a418bf7d8e592f058b131603057919f6bd4dc8e610947a1bb10adc3cf",
+  "size" : 6718153,
+  "version" : "1.56"
 }
