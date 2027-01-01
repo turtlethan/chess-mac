@@ -1,10 +1,8 @@
 {
   "notes": [
-    "Song changes are animated: the album cover spins like a coin, the old title flies out and the new one lands letter by letter while the cover's colors sweep across the bar. Going back a song plays it the other way",
-    "A friend who changed their username no longer gives you two alerts when they come online",
-    "The number of people in About shows once there are 1,000"
+    "A whole new opening: your own turtle dives onto a chess board, the squares light up in a wave of color, the letters of the logo burst out and your turtle flips onto them. Click to skip it"
   ],
-  "sha256": "d31829540a2756837f13b9ef42faaefed659eecbe14ff8c8191a75ac17acb346",
-  "size": 6190036,
-  "version": "1.52"
+  "sha256": "dd4e65a137d08769ab041f38976f129757044dfe2095161d4c8ff4acc35b99a4",
+  "size": 6244219,
+  "version": "1.53"
 }
