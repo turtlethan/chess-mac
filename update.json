@@ -1,13 +1,14 @@
 {
   "notes" : [
-    "Checkmate camera: when a game ends in checkmate, the camera moves in on the king and the last move plays again in slow motion",
-    "Opening styles: open Chess.mac in space, in a neon city or underwater. Pick one under Look in the settings",
-    "Rating roll: after a rated game, your new rating rolls in like a slot machine",
-    "Underdog mode: win while you're 3 or more points of material behind and you get your own celebration",
-    "Growing frame: a vine around your profile picture that grows with your streak, in 8 stages",
-    "Barebones mode: just chess, without turtles, celebrations or decorations. It's off until you turn it on, and everything is kept for when you turn it off"
+    "Ranks: Bronze, Silver, Gold, Platinum, Diamond, Master and Grandmaster for your Rapid, Blitz and Bullet ratings. Open them with Options, Ranks",
+    "Rank progress: after a rated game you see your rank and how far the next one is",
+    "Rank-up animation: your old emblem spins away and the new one lands, the first time you reach a rank each season",
+    "Ranked seasons: a new one every month. Play 5 rated games to earn a profile frame that looks like your best rank",
+    "Clutch stats: your comebacks, low-time wins and giants beaten, counted from now on",
+    "Ranks on profiles: see the rank next to anyone's ratings",
+    "New update window: what's new at a glance, and a turtle that swims along while it downloads"
   ],
-  "sha256" : "7e71cad96a4eeffebe3534b0f2cb5b4f5c49e6984b7f8936df7707e4dc36a710",
-  "size" : 6356528,
-  "version" : "1.54"
+  "sha256" : "1ece5ce7798eb63868dbe29fa6dd713ec6eb2134795aa9df89a395c9a51d2fc4",
+  "size" : 6546327,
+  "version" : "1.55"
 }
