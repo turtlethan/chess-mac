@@ -1,22 +1,10 @@
 {
   "notes" : [
-    "Competitive settings: a new tab with everything below. It's all off until you turn it on",
-    "FPS counter, ping and connection quality in the top bar",
-    "Full screen during games: fills the screen the moment a game starts. You can also press Shift-Command-F",
-    "Hide your opponent's rating and win rate until the game is over",
-    "Distraction-free mode: no chat, ads or side menu while you play",
-    "Low-latency mode: pieces move instantly and the board gets every step of your mouse",
-    "Animation speed: instant, fast, normal or slow",
-    "A volume for each kind of sound, like captures, checks and your opponent's moves",
-    "Mouse buttons: cancel premoves, flip the board and more with the middle, back and forward buttons",
-    "Escape can cancel all your premoves at once",
-    "Game controllers: play with an Xbox, PlayStation or Switch controller",
-    "Board side: always White or always Black at the bottom",
-    "Fixed: With the board turned around, low time alerts used your opponent's clock instead of yours",
-    "Fixed: The animated streak uses less than half the processor power it used to, and none when it's off the screen",
-    "Fixed: Name colors and ranks on profiles no longer wait for the whole page to load"
+    "Updates show how much is downloaded and how long it still takes, and say so when your internet is slow",
+    "Downloads are 20% smaller",
+    "Fixed: An update no longer gets stuck or starts over when the connection drops: it goes on where it stopped"
   ],
-  "sha256" : "c8dede3a418bf7d8e592f058b131603057919f6bd4dc8e610947a1bb10adc3cf",
-  "size" : 6718153,
-  "version" : "1.56"
+  "sha256" : "983e836558a27d109d96266f9f33040cd3cb351a076b7d9e5b060e1249ef546f",
+  "size" : 5308339,
+  "version" : "1.57"
 }
