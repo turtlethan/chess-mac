@@ -1,8 +1,13 @@
 {
-  "notes": [
-    "A whole new opening: your own turtle dives onto a chess board, the squares light up in a wave of color, the letters of the logo burst out and your turtle flips onto them. Click to skip it"
+  "notes" : [
+    "Checkmate camera: when a game ends in checkmate, the camera moves in on the king and the last move plays again in slow motion",
+    "Opening styles: open Chess.mac in space, in a neon city or underwater. Pick one under Look in the settings",
+    "Rating roll: after a rated game, your new rating rolls in like a slot machine",
+    "Underdog mode: win while you're 3 or more points of material behind and you get your own celebration",
+    "Growing frame: a vine around your profile picture that grows with your streak, in 8 stages",
+    "Barebones mode: just chess, without turtles, celebrations or decorations. It's off until you turn it on, and everything is kept for when you turn it off"
   ],
-  "sha256": "dd4e65a137d08769ab041f38976f129757044dfe2095161d4c8ff4acc35b99a4",
-  "size": 6244219,
-  "version": "1.53"
+  "sha256" : "7e71cad96a4eeffebe3534b0f2cb5b4f5c49e6984b7f8936df7707e4dc36a710",
+  "size" : 6356528,
+  "version" : "1.54"
 }
